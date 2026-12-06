@@ -1,12 +1,14 @@
 # Luong Hai Long
 
-[Resume (PDF)](resume/Luong_Hai_Long_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/lhlizdabezt) · [Email](mailto:luonghailong.work@gmail.com)
+[Resume (PDF)](resume/Luong_Hai_Long_CV.pdf)
 
 ![Profile views](https://komarev.com/ghpvc/?username=lhlizdabezt&label=Profile%20Views&color=0f766e&style=flat-square)
 
 ## About
 
-I study Electronics and Telecommunications Engineering at VNUHCM - University of Science. My projects include Verilog RTL and ASIC verification, Cyclone V FPGA integration with embedded Linux, and Python-based machine learning and computer vision. I am seeking internships in integrated circuit design, semiconductors, embedded electronics, machine learning, and computer vision.
+I study Electronics and Telecommunications Engineering at VNUHCM - University of Science. My course projects include Verilog design and verification for an SPI controller and dual-port RAM, embedded Linux on Cyclone V, TensorFlow Lite Micro on ESP32-CAM, and Python-based license plate recognition.
+
+I am seeking internships in integrated circuit design, semiconductors, embedded electronics, machine learning, or computer vision.
 
 ## Featured Repositories
 
@@ -36,19 +38,19 @@ Developed the ESP32-CAM subsystem for a three-person course project, including T
 
 ### [Vietnamese License Plate Recognition](https://github.com/lhlizdabezt/NhapMonAI)
 
-Co-developed a Python desktop application for YOLO detection and optical character recognition, plus a LAN gate demo, in a seven-person course project. The team's plate detector reached 99.45% mean average precision at 0.50 IoU on the project validation split.
+Co-developed a Python desktop application for YOLO detection and optical character recognition, plus a LAN gate demo, in a seven-person course project. The team's plate detector reached 99.45% mean average precision at an intersection-over-union threshold of 0.50 on the project validation split.
 
 <a href="https://github.com/lhlizdabezt/NhapMonAI/blob/v1.1.3/assets/alpr-pipeline-motion.gif"><img src="https://raw.githubusercontent.com/lhlizdabezt/NhapMonAI/v1.1.3/assets/alpr-pipeline-motion.gif" width="640" alt="License plate recognition workflow from image or video input to YOLO detection, optical character recognition, and the LAN gate demonstration" /></a>
 
 ### [Automatic Modulation Classification](https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification)
 
-Compared a random forest using 18 signal-processing features with a PyTorch 1D convolutional neural network. Their validation-tuned combination achieved 73.48% accuracy and 73.40% macro F1 on 1,320 held-out synthetic signal frames.
+Compared a random forest using 18 signal-processing features with a PyTorch 1D convolutional neural network. Their validation-tuned combination achieved 73.48% accuracy and 73.40% macro F1 on 1,320 held-out synthetic in-phase and quadrature (I/Q) frames.
 
 <a href="https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification/blob/v1.0.1/assets/readme/hybrid_confusion_matrix.png"><img src="https://raw.githubusercontent.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification/v1.0.1/assets/readme/hybrid_confusion_matrix.png" width="480" alt="Row-normalized confusion matrix for the hybrid classifier across six modulation classes" /></a>
 
 ## Contact
 
-- [Email](mailto:luonghailong.work@gmail.com) · [+84 988 114 708](tel:+84988114708)
+- [luonghailong.work@gmail.com](mailto:luonghailong.work@gmail.com) · +84 988 114 708
 - [LinkedIn](https://www.linkedin.com/in/lhlizdabezt), [YouTube](https://www.youtube.com/@lhlizdabezt), [Instagram](https://www.instagram.com/lhlizdabezt), [Facebook](https://www.facebook.com/wageseadrake), and [TikTok](https://www.tiktok.com/@wageseadrake)
 
 [Resume source (Typst)](resume/Luong_Hai_Long_CV.typ) | [Portfolio guide](docs/PORTFOLIO_GUIDE.md)

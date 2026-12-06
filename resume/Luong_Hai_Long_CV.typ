@@ -1,6 +1,6 @@
 // Adapted from skyzh/chicv at ab26f3d. https://github.com/skyzh/chicv
-#set document(title: "Luong Hai Long | Resume", author: "Luong Hai Long")
-#set page(paper: "a4", margin: (x: 15mm, y: 13mm))
+#set document(title: "Luong Hai Long - Engineering Resume", author: "Luong Hai Long")
+#set page(paper: "a4", margin: (x: 14mm, y: 13mm))
 #set text(
   font: "Times New Roman",
   size: 11pt,
@@ -8,13 +8,13 @@
   region: "US",
   hyphenate: false,
 )
-#set par(leading: 0.52em, spacing: 0.5em)
+#set par(leading: 0.55em, spacing: 0.5em)
 #set list(body-indent: 0.5em, spacing: 0.24em)
 
 #show link: underline
 #show heading: set text(font: "Linux Biolinum")
-#show heading.where(level: 1): set text(size: 24pt)
-#show heading.where(level: 1): set block(below: 7pt)
+#show heading.where(level: 1): set text(size: 23pt)
+#show heading.where(level: 1): set block(below: 8pt)
 #show heading.where(level: 2): set text(size: 13pt)
 #show heading.where(level: 2): set block(above: 8pt, below: 2pt)
 
@@ -54,21 +54,21 @@
 == Summary
 #chiline()
 
-Electronics and telecommunications engineering student with projects in digital IC verification, FPGA and microcontroller integration, and computer vision. Seeking semiconductor, embedded electronics, or machine learning internships.
+Electronics and telecommunications engineering student with Verilog ASIC, firmware, and Python projects. Seeking internships in IC design, semiconductors, embedded systems, machine learning, or computer vision.
 
 == Education
 #chiline()
 
 #dated([*VNUHCM - University of Science*], [Sep 2022 – Present])
 #v(3pt)
-Bachelor of Engineering, Electronics and Telecommunications Engineering (English-taught program) \
-Coursework in electronic IC design, analog electronics, computer memory, and digital signal processing.
+Bachelor of Engineering in Electronics and Telecommunications Engineering (English-taught program) \
+Coursework: Electronic IC Design, Analog Electronics, Computer Memory, Digital Signal Processing.
 
 == Experience
 #chiline()
 
-#entry([*BTP Holdings*], [Jan – Apr 2026], role: [Engineering Intern])[
-  - Documented appliance PCB inspections and post-repair functional checks. Supported supervised app-to-device connectivity tests during a 400-hour quality control and warranty-service internship.
+#entry([*BTP Holdings*], [Jan – Apr 2026], role: [Engineering Intern, Quality Control and Warranty Service])[
+  - Logged appliance PCB inspections and post-repair functional checks, and supported supervised app-to-device connectivity tests during a 400-hour internship.
 ]
 
 #entry(
@@ -76,7 +76,7 @@ Coursework in electronic IC design, analog electronics, computer memory, and dig
   [2023 – 2025],
   role: [Part-Time Repair Technician],
 )[
-  - Isolated power, display, storage, and thermal faults in phones, laptops, and desktops. Replaced faulty components and verified device operation before handover.
+  - Diagnosed power, display, storage, and thermal faults in phones and PCs, replaced faulty components, and verified device operation before handover.
 ]
 
 #entry(
@@ -84,7 +84,7 @@ Coursework in electronic IC design, analog electronics, computer memory, and dig
   [Nov 2023 – Jul 2024],
   role: [Technical Team Member],
 )[
-  - Assembled and tested circuit boards for student robots and IoT prototypes. Used C and Lua test routines to troubleshoot sensor wiring, power, and firmware during bring-up.
+  - Assembled circuit boards for student robotics and IoT prototypes. Used C and Lua test routines to isolate sensor wiring, power, and firmware faults during bring-up.
 ]
 
 == Projects
@@ -96,7 +96,7 @@ Coursework in electronic IC design, analog electronics, computer memory, and dig
   )[*Dual-Port RAM ASIC Design*]],
   [Jul 2026],
 )[
-  - Developed Verilog RTL and a self-checking testbench for a 16-word, 8-bit RAM on a four-person team. Passed all 12 VCS checks and matched all 160 Formality compare points after synthesis and routing.
+  - Developed Verilog RTL and a self-checking testbench for a 16-word, 8-bit RAM on a four-person team. Passed 12/12 Synopsys VCS checks and matched 160/160 Formality points after synthesis and routing.
 ]
 
 #entry(
@@ -105,7 +105,7 @@ Coursework in electronic IC design, analog electronics, computer memory, and dig
   )[*SPI Master ASIC Design*]],
   [Aug 2026],
 )[
-  - Co-developed an 8-bit, full-duplex SPI Mode 0 master. Verified all eight directed transactions in RTL and post-route simulations and matched all 46 Formality compare points in a two-person lab project.
+  - Co-developed an 8-bit full-duplex SPI Mode 0 master in Verilog on a two-person team. Passed 8/8 directed transactions in RTL and post-route SDF simulation and matched 46/46 Formality points.
 ]
 
 #entry(
@@ -114,7 +114,7 @@ Coursework in electronic IC design, analog electronics, computer memory, and dig
   )[*Cyclone V SoC Ethernet Controller*]],
   [Jan – Apr 2026],
 )[
-  - Co-developed a DE10-Standard controller on a five-person team. Routed PC and Android TCP commands through embedded Linux and an HPS-to-FPGA bridge to six seven-segment displays.
+  - Co-developed a Cyclone V DE10-Standard controller on a five-person team. Routed PC and Android TCP commands through embedded Linux and an HPS-to-FPGA bridge to drive six seven-segment displays.
 ]
 
 #entry(
@@ -123,7 +123,7 @@ Coursework in electronic IC design, analog electronics, computer memory, and dig
   )[*BioHub Sensor Telemetry Prototype*]],
   [Nov 2026],
 )[
-  - Integrated STM32 pulse oximetry and AHT20/BH1750 sensor data into an ESP32 Wi-Fi dashboard. Used a Python USB serial bridge to log five readings to CSV.
+  - Linked an STM32/MAX30100 pulse oximeter and AHT20/BH1750 sensors to an ESP32 Wi-Fi dashboard. Logged five readings to CSV over a Python USB serial bridge.
 ]
 
 #entry(
@@ -132,7 +132,7 @@ Coursework in electronic IC design, analog electronics, computer memory, and dig
   )[*Vietnamese License Plate Recognition*]],
   [Jan – Apr 2026],
 )[
-  - Co-developed a Python image and video inference app and LAN demo on a seven-person team using OpenCV, FastALPR OCR, and FFmpeg. The YOLO plate detector scored 99.45% mAP at 0.50 IoU on validation data.
+  - Co-developed a Python image/video inference app and LAN demo with OpenCV, FastALPR OCR, and FFmpeg. The seven-person team's YOLO detector achieved 99.45% mAP at 0.50 IoU on the validation set.
 ]
 
 #entry(
@@ -141,13 +141,13 @@ Coursework in electronic IC design, analog electronics, computer memory, and dig
   )[*Automatic Modulation Classification*]],
   [Aug 2026],
 )[
-  - Combined a scikit-learn random forest with a PyTorch 1D CNN to classify six modulation types, reaching 73.48% accuracy and 73.40% macro F1 on 1,320 held-out synthetic I/Q frames.
+  - Combined a scikit-learn random forest with a PyTorch 1D CNN to classify six modulation schemes. The hybrid reached 73.48% accuracy and 73.40% macro F1 on 1,320 held-out synthetic I/Q frames.
 ]
 
 == Technical Skills
 #chiline()
 
-*Digital IC design and EDA* — Verilog, VHDL, RTL simulation, synthesis, equivalence checking, place and route, Synopsys VCS, Design Compiler, Formality, IC Compiler II, Quartus Prime, LTspice \
-*Embedded systems* — STM32, ESP32, Cyclone V FPGA/SoC, embedded Linux, UART, SPI, I2C, TCP/IP \
+*Integrated circuit design* — Verilog, RTL simulation, synthesis, formal equivalence, place and route (Synopsys VCS, Design Compiler, Formality, IC Compiler II), LTspice \
+*FPGA and embedded* — VHDL, Cyclone V, Quartus Prime, STM32, ESP32, Linux, UART, SPI, I2C, TCP/IP \
 *Machine learning and computer vision* — PyTorch, scikit-learn, YOLO, OpenCV, OCR, Kaggle, Jupyter \
 *Programming and tools* — C, C++, Python, MATLAB, Git

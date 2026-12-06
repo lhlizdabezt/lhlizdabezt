@@ -11,7 +11,7 @@ The [GitHub profile](../README.md) highlights academic work in digital integrate
 
 ## Rebuild the resume
 
-Use Git and Typst with Times New Roman and Linux Biolinum installed. The [standalone Typst source](../resume/Luong_Hai_Long_CV.typ) includes the adapted ChiCV layout. The [resume PDF](../resume/Luong_Hai_Long_CV.pdf) is ready to read.
+The [resume PDF](../resume/Luong_Hai_Long_CV.pdf) was built with Typst 0.15.1, Times New Roman, and Linux Biolinum. Install these fonts to reproduce the layout. The [standalone source](../resume/Luong_Hai_Long_CV.typ) adapts [ChiCV](https://github.com/skyzh/chicv) under its [MIT license](../resume/LICENSE-ChiCV-MIT).
 
 ```powershell
 git clone https://github.com/lhlizdabezt/lhlizdabezt.git
