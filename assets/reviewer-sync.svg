@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
-  <title id="title">June 2026 reviewer guide sync</title>
-  <desc id="desc">Nine refreshed repositories with English reviewer guides, releases, topics, and professional profile links.</desc>
+  <title id="title">June 2026 repository updates</title>
+  <desc id="desc">Nine repositories updated with English setup guides and release notes.</desc>
   <defs>
     <style>
       .bg { fill: #0B3D91; }
@@ -19,10 +19,10 @@
   <rect class="bg" x="0" y="0" width="1200" height="470"/>
   <rect class="mark" x="950" y="45" width="105" height="105" rx="16"/>
   <rect class="mark" x="1040" y="205" width="135" height="58" rx="12"/>
-  <rect class="panel" x="44" y="34" width="866" height="120" rx="10"/>
-  <text class="label" x="72" y="74">LHLIZDABEZT ENGINEERING PORTFOLIO</text>
-  <text class="title" x="72" y="118">June 2026 Reviewer Guide Sync</text>
-  <text class="body" x="72" y="144">English README guides, release notes, topics, and public reviewer cards.</text>
+  <rect class="panel" x="44" y="30" width="866" height="136" rx="10"/>
+  <text class="label" x="72" y="62">LHLIZDABEZT ENGINEERING PORTFOLIO</text>
+  <text class="title" x="72" y="109">June 2026 Repository Updates</text>
+  <text class="body" x="72" y="146">English setup guides and release notes across nine repositories.</text>
 
   <g>
     <rect class="card" x="44" y="186" width="340" height="70" rx="8"/>

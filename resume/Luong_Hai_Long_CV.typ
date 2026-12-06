@@ -12,7 +12,7 @@
   hyphenate: false,
 )
 #set par(leading: 0.55em, spacing: 0.48em)
-#set list(body-indent: 0.5em, spacing: 0.25em)
+#set list(body-indent: 0.55em, spacing: 0.25em)
 
 #show link: underline
 #show heading: set text(font: "Linux Biolinum")
@@ -60,7 +60,7 @@
 == Summary
 #chiline()
 
-Electronics and telecommunications engineering student with projects in digital integrated circuit design, embedded electronics, and computer vision. Seeking semiconductor, embedded systems, and machine learning internships.
+Electronics and telecommunications engineering student with project experience in digital IC design, embedded systems, and computer vision. Seeking internships in semiconductors, embedded electronics, or machine learning.
 
 == Education
 #chiline()
@@ -70,14 +70,14 @@ Electronics and telecommunications engineering student with projects in digital 
   [Sep 2022 – Present],
 )
 #v(2pt)
-Bachelor of Engineering in Electronics and Telecommunications Engineering (English-taught program)
+Bachelor of Engineering, Electronics and Telecommunications Engineering (English-taught program)
 
 == Technical Skills
 #chiline()
 
 #skill(
   [Digital IC Design],
-  [Verilog, RTL simulation, synthesis, formal equivalence, place and route, timing analysis],
+  [Verilog, RTL verification, synthesis, formal equivalence, place and route, static timing analysis],
 ) \
 #skill(
   [EDA Tools],
@@ -89,11 +89,11 @@ Bachelor of Engineering in Electronics and Telecommunications Engineering (Engli
 ) \
 #skill(
   [Machine Learning and Computer Vision],
-  [PyTorch, YOLO, OpenCV, OCR, scikit-learn, TensorFlow Lite Micro],
+  [PyTorch, scikit-learn, YOLO, OpenCV, OCR, TensorFlow Lite Micro],
 ) \
 #skill([Programming and Tools], [C, C++, Python, MATLAB, Jupyter, Kaggle, Git])
 
-== Work Experience
+== Experience
 #chiline()
 
 #entry(
@@ -103,7 +103,7 @@ Bachelor of Engineering in Electronics and Telecommunications Engineering (Engli
   [Jan 2026 – Apr 2026],
   role: [Engineering Intern, Quality Control and Warranty Service],
 )[
-  - Documented appliance PCB inspections and fault observations during a 400-hour internship. Assisted with post-repair functional checks and app-to-device tests under supervision.
+  - Logged appliance PCB inspection findings and fault symptoms during a 400-hour internship. Assisted with post-repair functional testing and app-to-device connectivity checks under supervision.
 ]
 
 #entry(
@@ -111,7 +111,7 @@ Bachelor of Engineering in Electronics and Telecommunications Engineering (Engli
   [2023 – 2025],
   role: [Repair Technician (Part-Time)],
 )[
-  - Diagnosed power, display, storage, and thermal faults in phones, laptops, and desktops. Replaced components and checked operation before returning devices to customers.
+  - Isolated power, display, storage, and thermal faults in phones, laptops, and desktop PCs. Replaced components and verified device operation before return.
 ]
 
 #entry(
@@ -119,7 +119,7 @@ Bachelor of Engineering in Electronics and Telecommunications Engineering (Engli
   [Nov 2023 – Jul 2024],
   role: [Technical Team Member],
 )[
-  - Assembled circuit boards for student robotics and IoT prototypes. Wrote C and Lua test routines to isolate sensor wiring, power, and firmware faults during bring-up.
+  - Assembled and tested circuit boards for robotics and IoT prototypes. Used C and Lua test routines to diagnose sensor wiring, power delivery, and firmware faults during bring-up.
 ]
 
 == Projects
@@ -131,7 +131,7 @@ Bachelor of Engineering in Electronics and Telecommunications Engineering (Engli
   )[*Dual-Port RAM ASIC Design*],
   [Jul 2026],
 )[
-  - Implemented Verilog RTL and a self-checking testbench for a 16-word, 8-bit RAM on a four-person team. Passed 12/12 VCS checks and matched 160/160 Formality points after synthesis and routing.
+  - Implemented Verilog RTL and a self-checking testbench for a 16-word, 8-bit RAM on a four-person team. Passed 12 of 12 VCS checks and all 160 Formality compare points after synthesis and after routing.
 ]
 
 #entry(
@@ -140,7 +140,7 @@ Bachelor of Engineering in Electronics and Telecommunications Engineering (Engli
   )[*8-Bit SPI Master ASIC Design*],
   [Aug 2026],
 )[
-  - Co-developed an 8-bit, full-duplex SPI Mode 0 master in Verilog on a two-person team. Verified 8/8 directed transfers in RTL and SDF-annotated post-route simulations.
+  - Co-developed a full-duplex SPI Mode 0 master in Verilog with one teammate. Verified all eight directed transfers in VCS at RTL and after routing with SDF timing annotation.
 ]
 
 #entry(
@@ -149,7 +149,7 @@ Bachelor of Engineering in Electronics and Telecommunications Engineering (Engli
   )[*Cyclone V FPGA Ethernet Controller*],
   [Jan 2026 – Apr 2026],
 )[
-  - Co-developed a DE10-Standard prototype on a five-person team. Routed PC and Android TCP commands through a Linux server and the HPS-to-FPGA bridge to six VHDL-driven seven-segment displays.
+  - Co-developed a DE10-Standard prototype on a five-person team. Routed PC and Android TCP commands through embedded Linux and memory-mapped I/O to six FPGA-driven seven-segment displays.
 ]
 
 #entry(
@@ -158,7 +158,7 @@ Bachelor of Engineering in Electronics and Telecommunications Engineering (Engli
   )[*BioHub Sensor Telemetry*],
   [Nov 2026],
 )[
-  - Integrated STM32 and ESP32 sensor boards with a Python serial bridge. Bench-tested five-channel CSV logging, the ESP32 Wi-Fi dashboard, and telemetry recovery after disconnects.
+  - Integrated STM32 and ESP32 boards through a Python serial bridge. Bench-tested five-channel CSV logging, a local Wi-Fi dashboard, and telemetry recovery after serial disconnects.
 ]
 
 #entry(
@@ -167,7 +167,7 @@ Bachelor of Engineering in Electronics and Telecommunications Engineering (Engli
   )[*Vietnamese License Plate Recognition*],
   [Jan 2026 – Apr 2026],
 )[
-  - Co-developed Python image and video inference and a LAN demo using OpenCV and FastALPR OCR. The seven-person team measured 99.45% mAP at 0.50 IoU for its YOLO detector on the validation set.
+  - Co-developed a Python app and LAN demo using OpenCV and FastALPR for optical character recognition. The seven-member team’s YOLO plate detector reached 99.45% validation mAP at 0.50 IoU.
 ]
 
 #entry(
@@ -176,7 +176,7 @@ Bachelor of Engineering in Electronics and Telecommunications Engineering (Engli
   )[*AgriEye ESP32-CAM Plant-Leaf Classification*],
   [Aug 2026],
 )[
-  - Integrated camera capture and TensorFlow Lite Micro for a 38-class classifier on a three-person team. Flagged an INT8 candidate after a held-out field test returned 16.41% accuracy.
+  - Integrated ESP32-CAM capture and TensorFlow Lite Micro for 38-class leaf classification on a three-person team. Flagged the INT8 model for review after 16.41% accuracy on held-out field images.
 ]
 
 #entry(
@@ -185,5 +185,5 @@ Bachelor of Engineering in Electronics and Telecommunications Engineering (Engli
   )[*Automatic Modulation Classification*],
   [Aug 2026],
 )[
-  - Fused a scikit-learn random forest and a PyTorch 1D CNN for six modulation classes. Measured 73.48% accuracy and 73.40% macro F1 on 1,320 held-out synthetic I/Q frames.
+  - Combined a scikit-learn random forest and a PyTorch 1D CNN to classify six modulation types. Measured 73.48% accuracy and 73.40% macro F1 on 1,320 held-out synthetic I/Q frames.
 ]

@@ -1,5 +1,5 @@
-# Engineering resume and portfolio previews
+# Engineering resume and project visuals
 
-- Updated the one-page ChiCV resume with grouped skills, clarified project scopes and validation results, and source-verified experience dates.
-- Added cropped previews of the Cyclone V and ESP32-CAM hardware. The two photos load about 2.9 MB less data combined, and both retain links to their released originals.
-- Clarified the SPI team size and spelled out the license plate detector's validation metric.
+- Published the revised one-page ChiCV resume and its editable Typst source.
+- Updated the license plate animation to use a synthetic plate and fixed label positions.
+- Corrected spacing in the archived June 2026 repository overview and linked the AgriEye bench photo to the current project release.

@@ -34,13 +34,13 @@ Our five-person team used a Linux TCP service to receive text over Ethernet from
 
 Developed the ESP32-CAM subsystem for a three-person course project, with TensorFlow Lite Micro inference, a local camera interface, and microSD logging. The 38-class INT8 candidate scored 16.41% accuracy on held-out field images and was excluded from the firmware release.
 
-<a href="https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/blob/v1.0.2/project/agrieye/report/assets/camera_bench_20260820_102423.jpg"><img src="assets/agrieye-camera-bench-preview.jpg" width="480" alt="ESP32-CAM bench test with the camera aimed at a tomato image" /></a>
+<a href="https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/blob/v1.0.3/project/agrieye/report/assets/camera_bench_20260820_102423.jpg"><img src="assets/agrieye-camera-bench-preview.jpg" width="480" alt="ESP32-CAM bench test with the camera aimed at a tomato image" /></a>
 
 ### [Vietnamese License Plate Recognition](https://github.com/lhlizdabezt/NhapMonAI)
 
 Co-developed a Python desktop application and LAN gate demo that combined YOLO detection with optical character recognition in a seven-person course project. The plate detector achieved 99.45% mean average precision at an intersection-over-union threshold of 0.50 on the validation split.
 
-<a href="https://github.com/lhlizdabezt/NhapMonAI/blob/v1.1.3/assets/alpr-pipeline-motion.gif"><img src="https://raw.githubusercontent.com/lhlizdabezt/NhapMonAI/v1.1.3/assets/alpr-pipeline-motion.gif" width="640" alt="License plate recognition workflow from image or video input to YOLO detection, optical character recognition, and the LAN gate demonstration" /></a>
+<a href="https://github.com/lhlizdabezt/NhapMonAI/blob/v1.1.4/assets/alpr-pipeline-motion.gif"><img src="https://raw.githubusercontent.com/lhlizdabezt/NhapMonAI/v1.1.4/assets/alpr-pipeline-motion.gif" width="640" alt="License plate recognition workflow through YOLO detection, optical character recognition, and a LAN gate demonstration with a synthetic plate" /></a>
 
 ### [Automatic Modulation Classification](https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification)
 
