@@ -1,6 +1,6 @@
 # Visual sources
 
-The [profile README](../README.md) links each figure to the release revision of its project.
+Each figure in the [profile README](../README.md) links to its project release. The two IC layout previews crop the application controls from the source screenshots.
 
 | Figure | Source | Reading notes |
 | --- | --- | --- |

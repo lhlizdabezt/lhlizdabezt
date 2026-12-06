@@ -1,5 +1,5 @@
-# Engineering resume and GitHub profile
+# Engineering resume and project evidence
 
-- Updated the one-page ChiCV resume with verified internship and project evidence in IC design, embedded electronics, machine learning, and computer vision.
-- Revised the portfolio introduction and project descriptions for recruiter review. The six featured links match the profile pins.
-- Verified the one-page PDF and the six versioned figures. The editable Typst source and ChiCV license are included in the source archive.
+- Published the revised one-page ChiCV resume and its editable Typst source.
+- Tightened the six featured project descriptions and retained the links to their versioned engineering figures.
+- Cropped both IC layout previews to show the routed designs at readable sizes.

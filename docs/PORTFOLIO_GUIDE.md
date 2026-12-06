@@ -1,6 +1,6 @@
 # Portfolio guide
 
-The [GitHub profile](../README.md) highlights academic work in digital integrated circuits, semiconductor design, embedded electronics, machine learning, and computer vision. Each project illustration links to a released artifact.
+The [GitHub profile](../README.md) features six academic projects in digital integrated circuits, embedded electronics, machine learning, and computer vision. Each project illustration links to a released artifact.
 
 ## Review a project
 
@@ -24,7 +24,7 @@ Check the PDF reading order and links after editing the source. The [visual sour
 
 ## FAQ
 
-**What do the IC results cover?** The projects report RTL, Formality, timing, and physical design evidence from an academic tool flow. Review each project's evidence notes for remaining DRC or LVS items.
+**What do the IC results cover?** The projects report RTL, Formality, timing, and physical design evidence from an academic tool flow. The project reports document the scope of timing, design-rule, and layout-versus-schematic checks.
 
 **How should I compare the model results?** The license plate result measures detection on a validation split. The modulation classifier result uses a held-out synthetic test split. AgriEye reports a separate field assessment of its candidate embedded model.
 
