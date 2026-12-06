@@ -14,7 +14,7 @@ I am seeking internships in integrated circuit design, semiconductors, embedded 
 
 ### [SPI Master ASIC Laboratory](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory)
 
-Co-developed an 8-bit, full-duplex SPI Mode 0 master in Verilog. The team passed eight directed transactions in RTL and post-route simulation. Synopsys Formality matched 46 compare points after synthesis and after place and route.
+Co-developed an 8-bit, full-duplex SPI Mode 0 master in Verilog on a two-person team. The design passed eight directed transactions in RTL and post-route simulation. Synopsys Formality matched 46 compare points after synthesis and after place and route.
 
 <a href="https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.1/assets/spi-master-layout.png"><img src="assets/spi-master-layout-crop.png" width="360" alt="Synopsys IC Compiler II routed layout for the SPI master course design" /></a>
 
@@ -28,17 +28,17 @@ Wrote the Verilog RTL and self-checking testbench for a 16-word by 8-bit synchro
 
 Our five-person team used a Linux TCP service to receive text over Ethernet from PC and Android clients. The service wrote the display commands through the HPS-to-FPGA bridge to drive six seven-segment displays on the DE10-Standard.
 
-<a href="https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.9/assets/20260420_155346.jpg"><img src="https://raw.githubusercontent.com/lhlizdabezt/DoAnHeThongNhung/v1.0.9/assets/20260420_155346.jpg" width="480" alt="DE10-Standard board showing the FPGA-driven seven-segment output" /></a>
+<a href="https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.9/assets/20260420_155346.jpg"><img src="assets/cyclone-v-board-preview.jpg" width="480" alt="DE10-Standard board showing the FPGA-driven seven-segment output" /></a>
 
 ### [AgriEye ESP32-CAM Prototype](https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation)
 
 Developed the ESP32-CAM subsystem for a three-person course project, with TensorFlow Lite Micro inference, a local camera interface, and microSD logging. The 38-class INT8 candidate scored 16.41% accuracy on held-out field images and was excluded from the firmware release.
 
-<a href="https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/blob/v1.0.2/project/agrieye/report/assets/camera_bench_20260820_102423.jpg"><img src="https://raw.githubusercontent.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/v1.0.2/project/agrieye/report/assets/camera_bench_20260820_102423.jpg" width="480" alt="ESP32-CAM bench test with the camera aimed at a tomato image" /></a>
+<a href="https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/blob/v1.0.2/project/agrieye/report/assets/camera_bench_20260820_102423.jpg"><img src="assets/agrieye-camera-bench-preview.jpg" width="480" alt="ESP32-CAM bench test with the camera aimed at a tomato image" /></a>
 
 ### [Vietnamese License Plate Recognition](https://github.com/lhlizdabezt/NhapMonAI)
 
-Co-developed the Python desktop inference application and LAN gate demo in a seven-person course project using YOLO and optical character recognition. The plate detector achieved 99.45% mAP at 0.50 IoU on the project validation split.
+Co-developed a Python desktop application and LAN gate demo that combined YOLO detection with optical character recognition in a seven-person course project. The plate detector achieved 99.45% mean average precision at an intersection-over-union threshold of 0.50 on the validation split.
 
 <a href="https://github.com/lhlizdabezt/NhapMonAI/blob/v1.1.3/assets/alpr-pipeline-motion.gif"><img src="https://raw.githubusercontent.com/lhlizdabezt/NhapMonAI/v1.1.3/assets/alpr-pipeline-motion.gif" width="640" alt="License plate recognition workflow from image or video input to YOLO detection, optical character recognition, and the LAN gate demonstration" /></a>
 

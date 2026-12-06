@@ -1,6 +1,6 @@
 # Visual sources
 
-Each figure in the [profile README](../README.md) links to its project release. The two IC layout previews crop the application controls from the source screenshots.
+Each figure in the [profile README](../README.md) links to its original project artifact. The two IC layouts and two hardware photos use cropped previews so the relevant details are readable on the profile.
 
 | Figure | Source | Reading notes |
 | --- | --- | --- |
