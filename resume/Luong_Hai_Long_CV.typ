@@ -57,10 +57,10 @@
   #link("https://github.com/lhlizdabezt")[github.com/lhlizdabezt] |
   #link("https://www.linkedin.com/in/lhlizdabezt")[LinkedIn]]
 
-== Summary
+== Professional Summary
 #chiline()
 
-Electronics and telecommunications engineering student with project experience in digital IC design, embedded systems, and computer vision. Seeking internships in semiconductors, embedded electronics, or machine learning.
+Electronics and telecommunications engineering student seeking internships in semiconductors, embedded electronics, or applied machine learning. Project work spans digital IC design, firmware, and computer vision.
 
 == Education
 #chiline()
@@ -77,14 +77,14 @@ Bachelor of Engineering, Electronics and Telecommunications Engineering (English
 
 #skill(
   [Digital IC Design],
-  [Verilog, RTL verification, synthesis, formal equivalence, place and route, static timing analysis],
+  [Verilog, ASIC design flow, RTL verification, formal equivalence, static timing analysis],
 ) \
 #skill(
   [EDA Tools],
   [Synopsys VCS, Design Compiler, Formality, IC Compiler II, Quartus Prime, LTspice],
 ) \
 #skill(
-  [FPGA and Embedded],
+  [FPGA and Firmware],
   [VHDL, Cyclone V, STM32, ESP32, embedded Linux, UART, I2C, SPI, BLE, TCP/IP],
 ) \
 #skill(
@@ -103,7 +103,7 @@ Bachelor of Engineering, Electronics and Telecommunications Engineering (English
   [Jan 2026 – Apr 2026],
   role: [Engineering Intern, Quality Control and Warranty Service],
 )[
-  - Logged appliance PCB inspection findings and fault symptoms during a 400-hour internship. Assisted with post-repair functional testing and app-to-device connectivity checks under supervision.
+  - Logged appliance PCB inspection findings during a 400-hour internship. Supported post-repair functional tests and checked app-to-device connectivity under supervision.
 ]
 
 #entry(
@@ -111,7 +111,7 @@ Bachelor of Engineering, Electronics and Telecommunications Engineering (English
   [2023 – 2025],
   role: [Repair Technician (Part-Time)],
 )[
-  - Isolated power, display, storage, and thermal faults in phones, laptops, and desktop PCs. Replaced components and verified device operation before return.
+  - Diagnosed power, display, storage, and thermal faults in phones, laptops, and desktop PCs. Replaced faulty components and ran functional checks before returning devices.
 ]
 
 #entry(
@@ -119,7 +119,7 @@ Bachelor of Engineering, Electronics and Telecommunications Engineering (English
   [Nov 2023 – Jul 2024],
   role: [Technical Team Member],
 )[
-  - Assembled and tested circuit boards for robotics and IoT prototypes. Used C and Lua test routines to diagnose sensor wiring, power delivery, and firmware faults during bring-up.
+  - Assembled and tested circuit boards for robotics and IoT prototypes. Used C and Lua test routines to isolate wiring, power, and firmware faults during board bring-up.
 ]
 
 == Projects
@@ -131,7 +131,7 @@ Bachelor of Engineering, Electronics and Telecommunications Engineering (English
   )[*Dual-Port RAM ASIC Design*],
   [Jul 2026],
 )[
-  - Implemented Verilog RTL and a self-checking testbench for a 16-word, 8-bit RAM on a four-person team. Passed 12 of 12 VCS checks and all 160 Formality compare points after synthesis and after routing.
+  - Implemented a 16-word, 8-bit Verilog RAM and self-checking testbench on a four-person team. Passed all 12 VCS checks and matched 160 of 160 Formality compare points after synthesis and routing.
 ]
 
 #entry(
@@ -140,7 +140,7 @@ Bachelor of Engineering, Electronics and Telecommunications Engineering (English
   )[*8-Bit SPI Master ASIC Design*],
   [Aug 2026],
 )[
-  - Co-developed a full-duplex SPI Mode 0 master in Verilog with one teammate. Verified all eight directed transfers in VCS at RTL and after routing with SDF timing annotation.
+  - Co-developed a full-duplex SPI Mode 0 master in Verilog with one teammate. Passed all eight directed VCS transactions at RTL and in post-route simulation with SDF timing annotation.
 ]
 
 #entry(
@@ -149,7 +149,7 @@ Bachelor of Engineering, Electronics and Telecommunications Engineering (English
   )[*Cyclone V FPGA Ethernet Controller*],
   [Jan 2026 – Apr 2026],
 )[
-  - Co-developed a DE10-Standard prototype on a five-person team. Routed PC and Android TCP commands through embedded Linux and memory-mapped I/O to six FPGA-driven seven-segment displays.
+  - Co-developed a DE10-Standard prototype on a five-person team. Routed PC and Android TCP commands through embedded Linux and the HPS-to-FPGA bridge to six seven-segment displays.
 ]
 
 #entry(
@@ -158,7 +158,7 @@ Bachelor of Engineering, Electronics and Telecommunications Engineering (English
   )[*BioHub Sensor Telemetry*],
   [Nov 2026],
 )[
-  - Integrated STM32 and ESP32 boards through a Python serial bridge. Bench-tested five-channel CSV logging, a local Wi-Fi dashboard, and telemetry recovery after serial disconnects.
+  - Integrated STM32 and ESP32 with a Python serial bridge. Bench-tested CSV logging and a Wi-Fi dashboard for five sensor readings, including telemetry recovery after serial disconnects.
 ]
 
 #entry(
@@ -167,7 +167,7 @@ Bachelor of Engineering, Electronics and Telecommunications Engineering (English
   )[*Vietnamese License Plate Recognition*],
   [Jan 2026 – Apr 2026],
 )[
-  - Co-developed a Python app and LAN demo using OpenCV and FastALPR for optical character recognition. The seven-member team’s YOLO plate detector reached 99.45% validation mAP at 0.50 IoU.
+  - Co-developed a Python desktop app and LAN demo with OpenCV and FastALPR for optical character recognition. The seven-person team’s YOLO detector reached 99.45% mAP at 0.50 IoU on the validation set.
 ]
 
 #entry(
@@ -176,7 +176,7 @@ Bachelor of Engineering, Electronics and Telecommunications Engineering (English
   )[*AgriEye ESP32-CAM Plant-Leaf Classification*],
   [Aug 2026],
 )[
-  - Integrated ESP32-CAM capture and TensorFlow Lite Micro for 38-class leaf classification on a three-person team. Flagged the INT8 model for review after 16.41% accuracy on held-out field images.
+  - On a three-person team, integrated TensorFlow Lite Micro inference for 38 leaf classes on ESP32-CAM. Held back the INT8 candidate after it reached 16.41% accuracy on held-out field images.
 ]
 
 #entry(
@@ -185,5 +185,5 @@ Bachelor of Engineering, Electronics and Telecommunications Engineering (English
   )[*Automatic Modulation Classification*],
   [Aug 2026],
 )[
-  - Combined a scikit-learn random forest and a PyTorch 1D CNN to classify six modulation types. Measured 73.48% accuracy and 73.40% macro F1 on 1,320 held-out synthetic I/Q frames.
+  - Fused predictions from a scikit-learn random forest and PyTorch 1D CNN for six modulation classes. Measured 73.48% accuracy and 73.40% macro F1 on 1,320 held-out synthetic I/Q frames.
 ]

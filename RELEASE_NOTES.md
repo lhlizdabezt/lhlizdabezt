@@ -1,5 +1,5 @@
-# Engineering resume and project visuals
+# Engineering resume
 
-- Published the revised one-page ChiCV resume and its editable Typst source.
-- Updated the license plate animation to use a synthetic plate and fixed label positions.
-- Corrected spacing in the archived June 2026 repository overview and linked the AgriEye bench photo to the current project release.
+- Updated the one-page ChiCV resume with a shorter professional summary, grouped technical skills, and revised internship and project descriptions.
+- Published the tagged PDF and editable Typst source. The PDF contains selectable text and 12 distinct link destinations.
+- Updated the portfolio introduction to include the STM32 and ESP32 sensor telemetry project.

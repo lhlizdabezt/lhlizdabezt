@@ -1,12 +1,12 @@
 # Luong Hai Long
 
-[Resume (PDF)](resume/Luong_Hai_Long_CV.pdf)
+[Engineering Resume (PDF)](resume/Luong_Hai_Long_CV.pdf)
 
 ![Profile Views Counter](https://komarev.com/ghpvc/?username=lhlizdabezt&label=Profile%20Views&color=0f766e&style=flat-square)
 
 ## About
 
-I study Electronics and Telecommunications Engineering at VNUHCM - University of Science. My course projects span Verilog RTL verification and Synopsys physical design, embedded Linux on Cyclone V, and machine learning for camera images and radio signals.
+I study Electronics and Telecommunications Engineering at VNUHCM - University of Science. My projects include Verilog RTL verification and Synopsys physical design, embedded Linux on Cyclone V, STM32 and ESP32 sensor telemetry, and machine learning for images and radio signals.
 
 I am seeking internships in integrated circuit design, semiconductors, embedded electronics, machine learning, or computer vision.
 
