@@ -4,11 +4,11 @@ The [profile README](../README.md) links each figure to the release revision of 
 
 | Figure | Source | Reading notes |
 | --- | --- | --- |
-| SPI Master layout | [ETC10123 v1.0.0](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.0/assets/spi-master-layout.png) | ICC2 routed layout recorded in the laboratory flow. See the project evidence notes for verification limits. |
-| Dual-port RAM layout | [ETC10122 v1.0.3](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/blob/v1.0.3/assets/dual-port-ram-layout.png) | ICC2 layout of the 16-word, 8-bit course configuration. |
-| Cyclone V hardware demonstration | [DE10-Standard v1.0.8](https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.8/assets/20260420_155346.jpg) | Board photograph showing the FPGA-controlled displays. |
+| SPI master layout | [ETC10123 v1.0.1](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.1/assets/spi-master-layout.png) | Routed layout captured in Synopsys IC Compiler II. The project notes describe the remaining verification checks. |
+| Dual-port RAM layout | [ETC10122 v1.0.4](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/blob/v1.0.4/assets/dual-port-ram-layout.png) | Synopsys IC Compiler II layout of the 16-word by 8-bit course configuration. |
+| Cyclone V hardware demonstration | [DE10-Standard v1.0.9](https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.9/assets/20260420_155346.jpg) | Board photograph showing the FPGA-controlled displays. |
 | AgriEye bench test | [ETC00021 v1.0.2](https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/blob/v1.0.2/project/agrieye/report/assets/camera_bench_20260820_102423.jpg) | ESP32-CAM capture setup for a tomato image. |
-| License plate recognition animation | [NhapMonAI v1.1.2](https://github.com/lhlizdabezt/NhapMonAI/blob/v1.1.2/assets/alpr-pipeline-motion.gif) | Detection, optical character recognition, and the LAN gate demonstration. |
+| License plate recognition animation | [NhapMonAI v1.1.3](https://github.com/lhlizdabezt/NhapMonAI/blob/v1.1.3/assets/alpr-pipeline-motion.gif) | Detection, optical character recognition, and the LAN gate demonstration. |
 | Modulation classifier confusion matrix | [DEEPDSP-AMC v1.0.1](https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification/blob/v1.0.1/assets/readme/hybrid_confusion_matrix.png) | Row-normalized predictions across six modulation classes on the synthetic test split. |
 
 Earlier portfolio figures remain in their original files and tagged releases. To regenerate the archived notch-filter illustration, see [the plotting script](../scripts/plot_dsp_notch.py).
