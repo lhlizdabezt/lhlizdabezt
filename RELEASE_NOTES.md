@@ -1,9 +1,7 @@
 # Internship Portfolio and Resume
 
-- Updated the one-page ChiCV resume for computer vision, machine learning, computer networking, and telecommunications internships.
-- Aligned the six featured projects with the repositories pinned on the GitHub profile.
-- Added figures for modulation classification, OSPF routing, digital filtering, and wireless bit error rates. Kept the CT resampling figure and license plate recognition animation.
-- Adjusted archived profile visuals to keep labels and frames stationary.
-- Consolidated contact links and kept one profile views counter on the portfolio homepage.
+- Updated the portfolio for integrated circuit design, semiconductors, embedded electronics, machine learning, and computer vision internships.
+- Featured six projects with links to routed layouts, board demonstrations, and model evaluation results.
+- Updated the resume and documented how to rebuild it from the editable Typst source.
 
-The release includes the resume PDF, the editable Typst source, and a source archive from the tagged commit.
+This release includes the resume PDF, its editable source, and an archive of the tagged repository.

@@ -1,42 +1,31 @@
 # Portfolio guide
 
-This repository hosts Luong Hai Long's GitHub portfolio and resume. The six featured projects cover computer vision, machine learning, computer networks, telecommunications, and signal processing.
+The [GitHub profile](../README.md) highlights academic work in digital integrated circuits, semiconductor design, embedded electronics, machine learning, and computer vision. Each project illustration links to a released artifact.
 
-## Find the work
+## Review a project
 
-1. Open a featured project from the [profile README](../README.md).
-2. Read its scope and setup instructions before running code.
-3. Use the project's reports, notebooks, or laboratory records to inspect the methods and results.
-4. Download the relevant package from that project's Releases page.
+1. Open a featured repository from the [profile README](../README.md).
+2. Read the project scope and prerequisites before running the code.
+3. Use the reports, notebooks, or laboratory records to check the methods and results.
+4. Open the project's Releases page for packaged artifacts and version-specific setup notes.
 
-The [resume PDF](../resume/Luong_Hai_Long_CV.pdf) summarizes selected work. The [Typst source](../resume/Luong_Hai_Long_CV.typ) and [visual sources](../assets/README.md) support updates and figure verification.
+## Rebuild the resume
 
-## Update the profile locally
-
-Use Git, GitHub CLI, and Typst. To rebuild the DSP figure, install Python with NumPy, SciPy, and Matplotlib. The archived portfolio GIF renderer also uses Pillow.
+Use Git and Typst with Times New Roman and Linux Biolinum installed. The [standalone Typst source](../resume/Luong_Hai_Long_CV.typ) includes the adapted ChiCV layout. The [resume PDF](../resume/Luong_Hai_Long_CV.pdf) is ready to read.
 
 ```powershell
 git clone https://github.com/lhlizdabezt/lhlizdabezt.git
 cd lhlizdabezt
-gh auth status
-git pull --ff-only origin main
-```
-
-Edit the README or resume source. Rebuild affected artifacts with the commands below.
-
-```powershell
-python scripts/plot_dsp_notch.py
 typst compile resume/Luong_Hai_Long_CV.typ resume/Luong_Hai_Long_CV.pdf
 git diff --check
-git status --short
 ```
 
-Inspect image labels and the PDF, and verify featured links before staging changes. Build the release source archive from the committed revision. Push that commit before creating the release so the tag, PDF, and source archive refer to the same update.
+Check the PDF reading order and links after editing the source. The [visual sources](../assets/README.md) identify the version and origin of each embedded figure.
 
 ## FAQ
 
-**Where are the project files?** Open the relevant project repository for code, reports, examples, and available course material. Check that repository's Releases page for packaged files.
+**What do the IC results cover?** The projects report RTL, Formality, timing, and physical design evidence from an academic tool flow. Review each project's evidence notes for remaining DRC or LVS items.
 
-**What do the metrics mean?** The license plate metric measures YOLO detection on the project's validation split. The modulation-classification result measures the hybrid model on a separate synthetic test split.
+**How should I compare the model results?** The license plate result measures detection on a validation split. The modulation classifier result uses a held-out synthetic test split. AgriEye reports a separate field assessment of its candidate embedded model.
 
-**How can I contact Long?** Use the contact links in the [profile README](../README.md#contact).
+**Where can I reach Luong Hai Long?** Use the links in the [contact section](../README.md#contact).
