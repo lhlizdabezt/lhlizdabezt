@@ -6,7 +6,7 @@
 
 ## About
 
-I study Electronics and Telecommunications Engineering at VNUHCM - University of Science. My projects include Verilog RTL verification and ASIC implementation, embedded Linux on Cyclone V, and machine learning for camera and radio signals.
+I study Electronics and Telecommunications Engineering at VNUHCM - University of Science. My course projects span Verilog RTL verification and Synopsys physical design, embedded Linux on Cyclone V, and machine learning for camera images and radio signals.
 
 I am seeking internships in integrated circuit design, semiconductors, embedded electronics, machine learning, or computer vision.
 
@@ -14,19 +14,19 @@ I am seeking internships in integrated circuit design, semiconductors, embedded 
 
 ### [SPI Master ASIC Laboratory](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory)
 
-Co-developed an 8-bit, full-duplex SPI Mode 0 controller in Verilog. The team ran the same eight directed transactions in RTL and post-route simulation and documented the synthesis, formal equivalence, and physical design results.
+Co-developed an 8-bit, full-duplex SPI Mode 0 master in Verilog. The team passed eight directed transactions in RTL and post-route simulation. Synopsys Formality matched 46 compare points after synthesis and after place and route.
 
 <a href="https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.1/assets/spi-master-layout.png"><img src="assets/spi-master-layout-crop.png" width="360" alt="Synopsys IC Compiler II routed layout for the SPI master course design" /></a>
 
 ### [Synchronous Dual-Port RAM](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design)
 
-Implemented a synchronous, read-first dual-port RAM in Verilog. The 16-word by 8-bit design passed 12 directed RTL checks. Synopsys Formality matched 160 compare points after synthesis and after place and route.
+Wrote the Verilog RTL and self-checking testbench for a 16-word by 8-bit synchronous, read-first dual-port RAM in a four-person course project. The design passed 12 RTL checks, and Synopsys Formality matched 160 compare points after synthesis and after place and route.
 
 <a href="https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/blob/v1.0.4/assets/dual-port-ram-layout.png"><img src="assets/dual-port-ram-layout-crop.png" width="360" alt="Synopsys IC Compiler II layout for the 16-word dual-port RAM course design" /></a>
 
 ### [Cyclone V SoC Ethernet Controller](https://github.com/lhlizdabezt/DoAnHeThongNhung)
 
-Our five-person team used a Linux TCP service and the HPS-to-FPGA bridge to drive six seven-segment displays on the DE10-Standard. A PC or Android client sent the text over Ethernet.
+Our five-person team used a Linux TCP service to receive text over Ethernet from PC and Android clients. The service wrote the display commands through the HPS-to-FPGA bridge to drive six seven-segment displays on the DE10-Standard.
 
 <a href="https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.9/assets/20260420_155346.jpg"><img src="https://raw.githubusercontent.com/lhlizdabezt/DoAnHeThongNhung/v1.0.9/assets/20260420_155346.jpg" width="480" alt="DE10-Standard board showing the FPGA-driven seven-segment output" /></a>
 
@@ -50,7 +50,7 @@ Compared a random forest using 18 signal-processing features with a PyTorch 1D c
 
 ## Contact
 
-- [luonghailong.work@gmail.com](mailto:luonghailong.work@gmail.com) · +84 988 114 708
+- [luonghailong.work@gmail.com](mailto:luonghailong.work@gmail.com) and +84 988 114 708
 - [LinkedIn](https://www.linkedin.com/in/lhlizdabezt), [YouTube](https://www.youtube.com/@lhlizdabezt), [Instagram](https://www.instagram.com/lhlizdabezt), [Facebook](https://www.facebook.com/wageseadrake), and [TikTok](https://www.tiktok.com/@wageseadrake)
 
-[Resume source (Typst)](resume/Luong_Hai_Long_CV.typ) | [Portfolio guide](docs/PORTFOLIO_GUIDE.md)
+[Resume source (Typst)](resume/Luong_Hai_Long_CV.typ) and [portfolio guide](docs/PORTFOLIO_GUIDE.md)

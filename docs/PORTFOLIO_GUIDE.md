@@ -16,11 +16,11 @@ The [resume PDF](../resume/Luong_Hai_Long_CV.pdf) was built with Typst 0.15.1, T
 ```powershell
 git clone https://github.com/lhlizdabezt/lhlizdabezt.git
 cd lhlizdabezt
-typst compile --pdf-standard a-2u resume/Luong_Hai_Long_CV.typ resume/Luong_Hai_Long_CV.pdf
+typst compile --pdf-standard a-2a,ua-1 resume/Luong_Hai_Long_CV.typ resume/Luong_Hai_Long_CV.pdf
 git diff --check
 ```
 
-Check the PDF reading order and links after editing the source. The [visual sources](../assets/README.md) identify the version and origin of each embedded figure.
+After editing the source, verify that the PDF fits on one page, the text is selectable in section order, and all contact and project links resolve. The [visual sources](../assets/README.md) identify the version and origin of each embedded figure.
 
 ## FAQ
 
