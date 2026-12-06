@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="title desc">
   <title id="title">Networked AI systems motion card</title>
-  <desc id="desc">Animated SVG showing computer vision, machine learning, communications, FPGA and embedded systems as connected evidence tracks.</desc>
+  <desc id="desc">Stationary cards label computer vision, machine learning, communications, and FPGA projects.</desc>
   <style>
     .bg { fill: #0f172a; }
     .title { font: 800 30px Segoe UI, Arial, sans-serif; fill: #f8fafc; }
@@ -8,13 +8,14 @@
     .small { font: 600 14px Segoe UI, Arial, sans-serif; fill: #bae6fd; }
     .card { fill: #111827; stroke: #38bdf8; stroke-width: 2; }
     .card2 { fill: #172554; stroke: #f59e0b; stroke-width: 2; }
-    .pulse { animation: pulse 2.2s ease-in-out infinite; transform-origin: center; }
-    @keyframes pulse { 0%, 100% { opacity: .55; transform: scale(.96); } 50% { opacity: 1; transform: scale(1.04); } }
+    .pulse { animation: pulse 3s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: .72; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
   </style>
   <rect class="bg" width="900" height="320" rx="28" />
-  <text x="48" y="58" class="title">Evidence-Backed Engineering Portfolio</text>
+  <text x="48" y="58" class="title">Computer Vision and Communications</text>
   <text x="48" y="88" class="small">Computer Vision - AI and ML - Network Communications - FPGA SoC - Embedded Systems</text>
-  <rect x="40" y="112" width="820" height="132" rx="26" fill="#0b1220" stroke="#1e293b" stroke-width="2" opacity=".72" />
+  <rect x="40" y="112" width="820" height="152" rx="26" fill="#0b1220" stroke="#1e293b" stroke-width="2" opacity=".72" />
   <g>
     <rect x="52" y="124" width="182" height="96" rx="18" class="card" />
     <rect x="268" y="124" width="182" height="96" rx="18" class="card2" />

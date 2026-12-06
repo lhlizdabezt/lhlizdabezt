@@ -72,9 +72,9 @@ def make_frame(index: int) -> Image.Image:
 
     phase = index / FRAMES
     for i, (title, subtitle, box, color) in enumerate(CARDS):
-        pulse = 0.72 + 0.28 * (0.5 + 0.5 * math.sin(2 * math.pi * (phase + i * 0.12)))
-        fill = (8, 17, 34, 226)
-        outline = tuple(int(color[j] * pulse + 255 * (1 - pulse) * 0.18) for j in range(3)) + (255,)
+        pulse = 0.08 + 0.10 * (0.5 + 0.5 * math.sin(2 * math.pi * (phase + i * 0.12)))
+        fill = tuple(int(base + tone * pulse) for base, tone in zip((8, 17, 34), color)) + (255,)
+        outline = color + (255,)
         rounded(draw, box, 16, fill, outline, 2)
         left, top, right, _ = box
         draw_text(draw, (left + 20, top + 18), title, (248, 250, 252, 255), FONT_CARD)

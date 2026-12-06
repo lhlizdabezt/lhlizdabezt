@@ -1,122 +1,57 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/lhlizdabezt/lhlizdabezt/main/assets/profile-hero.svg" alt="Luong Hai Long engineering portfolio banner" />
-</p>
+# Luong Hai Long
 
-<h1 align="center">Luong Hai Long - Computer Vision, Machine Learning, and Network Communications</h1>
+[Resume (PDF)](resume/Luong_Hai_Long_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/lhlizdabezt)
 
-<p align="center">
-  <a href="https://github.com/lhlizdabezt?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-36%20public%20repositories-38BDF8?style=for-the-badge&logo=github&logoColor=0f172a" alt="GitHub portfolio with 36 public repositories" /></a>
-  <a href="https://github.com/lhlizdabezt"><img src="https://komarev.com/ghpvc/?username=lhlizdabezt&label=Profile%20Views&color=0f766e&style=for-the-badge" alt="GitHub profile views counter" /></a>
-  <a href="https://www.linkedin.com/in/lhlizdabezt"><img src="https://img.shields.io/badge/LinkedIn-lhlizdabezt-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile for Luong Hai Long" /></a>
-  <a href="mailto:luonghailong.work@gmail.com"><img src="https://img.shields.io/badge/Work%20Email-luonghailong.work%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Work email luonghailong.work@gmail.com" /></a>
-  <a href="mailto:22207056@student.hcmus.edu.vn"><img src="https://img.shields.io/badge/Student%20Email-22207056%40student.hcmus.edu.vn-2563eb?style=for-the-badge" alt="Student email 22207056@student.hcmus.edu.vn" /></a>
-  <a href="tel:+84988114708"><img src="https://img.shields.io/badge/Phone-%2B84%20988%20114%20708-0f766e?style=for-the-badge" alt="Phone +84 988 114 708" /></a>
-  <a href="resume/Luong_Hai_Long_CV.pdf"><img src="https://img.shields.io/badge/Resume-PDF%20CV-334155?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume PDF for Luong Hai Long" /></a>
-</p>
-
-<p align="center">
-  <a href="https://www.facebook.com/wageseadrake"><img src="https://img.shields.io/badge/Facebook-wageseadrake-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook profile" /></a>
-  <a href="https://www.instagram.com/lhlizdabezt"><img src="https://img.shields.io/badge/Instagram-lhlizdabezt-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram profile" /></a>
-  <a href="https://www.linkedin.com/in/lhlizdabezt"><img src="https://img.shields.io/badge/LinkedIn-lhlizdabezt-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
-  <a href="https://www.youtube.com/@lhlizdabezt"><img src="https://img.shields.io/badge/YouTube-lhlizdabezt-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube channel" /></a>
-  <a href="https://www.tiktok.com/@wageseadrake"><img src="https://img.shields.io/badge/TikTok-wageseadrake-111827?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok profile" /></a>
-</p>
-
-<p align="center">
-  <img width="900" src="https://raw.githubusercontent.com/lhlizdabezt/lhlizdabezt/main/assets/github-dashboard.svg" alt="October 1, 2026 inventory: 36 public repositories, 33 public non-fork repositories, and six featured projects" />
-</p>
-
-<p align="center">
-  <img width="760" src="https://raw.githubusercontent.com/lhlizdabezt/lhlizdabezt/main/assets/signal-flow.gif" alt="Stationary project cards with subtle color changes for computer vision, machine learning, computer networks, and telecommunications" />
-</p>
+![Profile views](https://komarev.com/ghpvc/?username=lhlizdabezt&label=Profile%20Views&color=0f766e&style=flat-square)
 
 ## About
 
-My academic work in Electronics and Telecommunications Engineering at VNUHCM - University of Science focuses on computer vision, machine learning, deep learning, computer networks, and telecommunications.
+My Electronics and Telecommunications Engineering work at VNUHCM - University of Science spans computer vision, deep learning, and communications. I co-developed a Python license plate recognition demo and completed Cisco Packet Tracer labs on routing, switching, and wireless access. I also use Python and MATLAB to study digital filters, modulation classification, and wireless channels.
 
-The six featured projects cover YOLO/OCR license plate recognition, CT image processing, I/Q signal classification with a 1D CNN, Cisco network configuration, and MATLAB/Python communications studies. Their repositories contain code, notebooks, reports, and releases with explicit coursework, team, or prototype scope.
+I am seeking internships in computer vision, machine learning, computer networking, or telecommunications.
 
-I am seeking internships in computer vision, machine learning, network engineering, and telecommunications. Embedded firmware and FPGA/SoC projects provide additional experience with device interfaces and debugging. The linked one-page resume was updated on September 16, 2026; this profile was reviewed on October 1, 2026.
+## Featured Repositories
+
+### [Vietnamese License Plate Recognition](https://github.com/lhlizdabezt/NhapMonAI)
+
+In a seven-person course project, I co-developed the Python desktop inference app and a LAN gate demo. The team's YOLO detector reached 99.45% mean average precision at IoU 0.50 on the project validation set.
+
+<a href="https://github.com/lhlizdabezt/NhapMonAI/blob/v1.1.2/assets/alpr-pipeline-motion.gif"><img src="https://raw.githubusercontent.com/lhlizdabezt/NhapMonAI/v1.1.2/assets/alpr-pipeline-motion.gif" width="640" alt="License plate recognition workflow from image or video input through YOLO detection, OCR, and the LAN gate prototype" /></a>
+
+### [Automatic Modulation Classification](https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification)
+
+Compared a Random Forest using 18 signal-processing features with a PyTorch 1D convolutional neural network. A validation-tuned combination reached 73.48% accuracy and 73.40% macro-F1 on 1,320 held-out synthetic in-phase and quadrature (I/Q) frames.
+
+<a href="https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification/blob/v1.0.1/assets/readme/hybrid_confusion_matrix.png"><img src="https://raw.githubusercontent.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification/v1.0.1/assets/readme/hybrid_confusion_matrix.png" width="450" alt="Row-normalized confusion matrix for the hybrid classifier across six modulation classes" /></a>
+
+### [Biomedical Image Processing Laboratory](https://github.com/lhlizdabezt/Biomedical-Image-Processing-Laboratory-2026)
+
+Implemented spatial convolution, FFT-based filtering, and resampling in Python notebooks. Compared bilinear and bicubic restoration of an academic CT image using structural similarity (SSIM) and pixel-error metrics.
+
+<a href="https://github.com/lhlizdabezt/Biomedical-Image-Processing-Laboratory-2026/blob/v1.0.1/assets/results/lab-02/12_resampling_overview.png"><img src="assets/ct-resampling-results.png" width="450" alt="Original CT image, downsampled image, and bilinear and bicubic restorations from Laboratory 2" /></a>
+
+### [Digital Signal Processing Laboratory](https://github.com/lhlizdabezt/Digital-Signal-Processing-Laboratory-2026)
+
+Completed seven Jupyter labs covering sampling, linear time-invariant systems, Fourier analysis, and digital filters. The final lab used SciPy to design a 50 Hz infinite impulse response notch filter and evaluate it on a simulated signal.
+
+<a href="https://github.com/lhlizdabezt/Digital-Signal-Processing-Laboratory-2026/tree/v1.1.0/labs/lab-07"><img src="assets/dsp-notch-response.png" width="540" alt="Magnitude response of the Laboratory 7 filter with a notch centered at 50 Hz" /></a>
+
+### [Network Technology Laboratory](https://github.com/lhlizdabezt/Network-Technology-Laboratory-2026)
+
+Configured six Cisco Packet Tracer labs covering VLANs, inter-VLAN routing, OSPF, DHCP, NAT, and wireless LANs. Verified routes, adjacencies, address assignment, and host reachability in the relevant topologies.
+
+<a href="https://github.com/lhlizdabezt/Network-Technology-Laboratory-2026/blob/v1.2.1/labs/05-ospf/assets/01_topology.png"><img src="https://raw.githubusercontent.com/lhlizdabezt/Network-Technology-Laboratory-2026/v1.2.1/labs/05-ospf/assets/01_topology.png" width="530" alt="Cisco Packet Tracer topology used for the Laboratory 5 OSPF routing exercise" /></a>
+
+### [Wireless Communications MATLAB Practice](https://github.com/lhlizdabezt/ThucHanhTruyenThongKhongDay)
+
+Simulated Rayleigh and Rician fading, OFDM channel estimation, and MIMO diversity in MATLAB. Compared bit error rates and capacity under different simulated channel and receiver conditions.
+
+<a href="https://github.com/lhlizdabezt/ThucHanhTruyenThongKhongDay/blob/v1.0.4/assets/plots/lab-02-bpsk-rayleigh-ber.png"><img src="https://raw.githubusercontent.com/lhlizdabezt/ThucHanhTruyenThongKhongDay/v1.0.4/assets/plots/lab-02-bpsk-rayleigh-ber.png" width="540" alt="Simulated and theoretical BPSK bit error rates under Rayleigh fading with an AWGN reference" /></a>
 
 ## Contact
 
-| Channel | Link |
-|---|---|
-| Work email | [luonghailong.work@gmail.com](mailto:luonghailong.work@gmail.com) |
-| Student email | [22207056@student.hcmus.edu.vn](mailto:22207056@student.hcmus.edu.vn) |
-| Phone | [+84 988 114 708](tel:+84988114708) |
-| Resume | [Luong Hai Long CV, updated September 16, 2026](resume/Luong_Hai_Long_CV.pdf) |
-| Resume source | [Editable Typst source](resume/Luong_Hai_Long_CV.typ) |
-| GitHub | [github.com/lhlizdabezt](https://github.com/lhlizdabezt) |
-| LinkedIn | [linkedin.com/in/lhlizdabezt](https://www.linkedin.com/in/lhlizdabezt) |
-| Facebook | [facebook.com/wageseadrake](https://www.facebook.com/wageseadrake) |
-| Instagram | [instagram.com/lhlizdabezt](https://www.instagram.com/lhlizdabezt) |
-| YouTube | [youtube.com/@lhlizdabezt](https://www.youtube.com/@lhlizdabezt) |
-| TikTok | [tiktok.com/@wageseadrake](https://www.tiktok.com/@wageseadrake) |
+- Email [luonghailong.work@gmail.com](mailto:luonghailong.work@gmail.com)
+- Phone +84 988 114 708
+- [LinkedIn](https://www.linkedin.com/in/lhlizdabezt), [YouTube](https://www.youtube.com/@lhlizdabezt), [Instagram](https://www.instagram.com/lhlizdabezt), [Facebook](https://www.facebook.com/wageseadrake), and [TikTok](https://www.tiktok.com/@wageseadrake)
 
-## Featured Portfolio Repositories
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/lhlizdabezt/NhapMonAI">Vietnamese ALPR with YOLO and OCR</a></h3>
-      <p>Computer vision project using YOLO/PyTorch detection, OCR/FastALPR recognition, Kaggle/IPYNB training evidence, Python desktop inference and a bounded LAN demonstration.</p>
-      <p><img src="https://raw.githubusercontent.com/lhlizdabezt/NhapMonAI/v1.1.2/assets/alpr-pipeline-motion.gif" alt="Line-free NhapMonAI animated ALPR evidence card" width="100%" /></p>
-      <p><a href="assets/alpr-training-results.png"><img src="assets/alpr-training-results.png" alt="YOLO continuation run showing training and validation losses, detector precision, recall, mAP50, and mAP50-95" width="100%" /></a><br />Detector training and validation curves from the project report.</p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/lhlizdabezt/Biomedical-Image-Processing-Laboratory-2026">Biomedical Image Processing Laboratory</a></h3>
-      <p>Python/Jupyter coursework covering manual pixel operations, CT ROI analysis, explicit spatial and FFT filtering, image resampling and quantitative SSIM comparison.</p>
-      <p><img src="https://raw.githubusercontent.com/lhlizdabezt/Biomedical-Image-Processing-Laboratory-2026/v1.0.1/assets/portfolio-motion.svg" alt="Biomedical image processing laboratory evidence overview" width="100%" /></p>
-      <p><a href="assets/ct-resampling-results.png"><img src="assets/ct-resampling-results.png" alt="CT coursework comparison of the original image, factor-two downsampling, bilinear restoration, and bicubic restoration with SSIM values" width="100%" /></a><br />CT resampling and SSIM comparison from Laboratory 2.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification">DEEPDSP-AMC Automatic Modulation Classification</a></h3>
-      <p>Six-class I/Q signal classification using 18 DSP features, a 400-tree Random Forest, a compact 1D CNN and validation-selected probability fusion, with explicit synthetic-data limits.</p>
-      <p><img src="https://raw.githubusercontent.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification/v1.0.1/assets/deepdsp-amc-banner.svg" alt="DEEPDSP AMC automatic modulation classification evidence overview" width="100%" /></p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/lhlizdabezt/Network-Technology-Laboratory-2026">Network Technology Laboratory 2026</a></h3>
-      <p>Six Cisco Packet Tracer laboratories plus midterm and final-review records covering dual-stack access, VLANs, OSPF, NAT, WLAN, and application services.</p>
-      <p><img src="https://raw.githubusercontent.com/lhlizdabezt/Network-Technology-Laboratory-2026/v1.2.1/assets/course-hero.svg" alt="Network Technology Laboratory 2026 evidence overview" width="100%" /></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/lhlizdabezt/ThucHanhTruyenThongKhongDay">Wireless Communications MATLAB Practice</a></h3>
-      <p>Twenty-three MATLAB scripts covering Rayleigh and Rician fading, BER Monte Carlo studies, OFDM, MIMO, SVD precoding, equalizers and diversity techniques.</p>
-      <p><img src="https://raw.githubusercontent.com/lhlizdabezt/ThucHanhTruyenThongKhongDay/portfolio-refresh-2026-08-29/assets/portfolio-motion.svg" alt="Wireless communications MATLAB portfolio visual" width="100%" /></p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/lhlizdabezt/Digital-Signal-Processing-Laboratory-2026">Digital Signal Processing Laboratory 2026</a></h3>
-      <p>Executed Jupyter work across Labs 1-7: sampling, LTI systems, Fourier analysis, frequency response, FIR/IIR design and audio filtering, with 180 searchable report pages.</p>
-      <p><img src="https://raw.githubusercontent.com/lhlizdabezt/Digital-Signal-Processing-Laboratory-2026/v1.1.0/assets/dsp-lab-motion.svg" alt="Digital Signal Processing Laboratory 2026 spectrum and reproducibility visual" width="100%" /></p>
-    </td>
-  </tr>
-</table>
-
-## Technical Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,opencv,c,cpp,arduino,linux,git,vscode,matlab,bash,latex,sqlite&perline=13" alt="Technical tool icons" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Computer%20Vision-YOLO%20OCR%20OpenCV-2563eb?style=for-the-badge" alt="Computer vision: YOLO OCR OpenCV" />
-  <img src="https://img.shields.io/badge/AI%20%2F%20ML-PyTorch%20Kaggle-D95319?style=for-the-badge" alt="AI and machine learning: PyTorch Kaggle" />
-  <img src="https://img.shields.io/badge/Networks%20%2F%20Security-Cisco%20IOS%20SSH%20OSPF%20NAT-0ea5e9?style=for-the-badge" alt="Networks and security: Cisco IOS SSH OSPF NAT" />
-  <img src="https://img.shields.io/badge/FPGA%20%2F%20SoC-Quartus%20Cyclone%20V-334155?style=for-the-badge" alt="FPGA SoC Quartus Cyclone V" />
-  <img src="https://img.shields.io/badge/ASIC%20%2F%20RTL-Verilog%20Formality%20ICC2-5e6ad2?style=for-the-badge" alt="ASIC RTL Verilog Formality ICC2" />
-  <img src="https://img.shields.io/badge/Embedded-STM32%20BLE%20UART-0f766e?style=for-the-badge" alt="Embedded systems STM32 BLE UART" />
-  <img src="https://img.shields.io/badge/Instrumentation-Sensors%20ADC%20Calibration-7c3aed?style=for-the-badge" alt="Instrumentation sensors ADC calibration" />
-  <img src="https://img.shields.io/badge/MATLAB-DSP%20BER%20Wireless-f59e0b?style=for-the-badge" alt="MATLAB DSP BER Wireless" />
-  <img src="https://img.shields.io/badge/Antennas%20%2F%20RF-Arrays%20Friis%20Propagation-0F62FE?style=for-the-badge" alt="Antennas and radio frequency engineering: arrays, Friis transmission and propagation" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/lhlizdabezt/lhlizdabezt/main/assets/profile-footer.svg" alt="Footer banner for the engineering portfolio" />
-</p>
-
-Source and update instructions: [Portfolio guide](docs/PORTFOLIO_GUIDE.md).
+[Resume source (Typst)](resume/Luong_Hai_Long_CV.typ) · [Portfolio guide](docs/PORTFOLIO_GUIDE.md)

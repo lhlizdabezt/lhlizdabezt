@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="330" viewBox="0 0 1100 330" role="img" aria-labelledby="title desc">
   <title id="title">Network and communications portfolio card</title>
-  <desc id="desc">ASCII-safe line-free portfolio card for TCP IP, BLE, UART, digital communications and wireless communications evidence.</desc>
+  <desc id="desc">Four stationary cards summarize TCP/IP, BLE, digital communications, and wireless communications projects.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0f172a" />
@@ -12,13 +12,14 @@
       .subtitle { font: 650 22px Segoe UI, Arial, sans-serif; fill: #dbeafe; letter-spacing: 0; }
       .nodeText { font: 800 17px Segoe UI, Arial, sans-serif; fill: #0f172a; text-anchor: middle; letter-spacing: 0; }
       .caption { font: 600 18px Segoe UI, Arial, sans-serif; fill: #e2e8f0; letter-spacing: 0; }
-      .node { animation: glow 2.8s ease-in-out infinite; transform-origin: center; }
+      .node circle { animation: glow 3s ease-in-out infinite; }
       .panel { fill: rgba(255,255,255,.08); stroke: rgba(255,255,255,.20); stroke-width: 1.2; }
-      @keyframes glow { 0%, 100% { opacity: .76; transform: scale(.985); } 50% { opacity: 1; transform: scale(1.025); } }
+      @keyframes glow { 0%, 100% { opacity: .85; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .node circle { animation: none; } }
     </style>
   </defs>
   <rect width="1100" height="330" rx="26" fill="url(#bg)" />
-  <rect x="38" y="38" width="1024" height="254" rx="22" class="panel" />
+  <rect x="38" y="38" width="1024" height="264" rx="22" class="panel" />
   <text x="70" y="94" class="title">Network + Communications Evidence</text>
   <text x="70" y="134" class="subtitle">TCP/IP, BLE, UART/VCOM, DSP, BER, OFDM, MIMO</text>
   <g font-family="Segoe UI, Arial, sans-serif">
@@ -43,6 +44,6 @@
       <text x="930" y="228" class="nodeText">MIMO</text>
     </g>
   </g>
-  <rect x="70" y="268" width="890" height="28" rx="14" fill="rgba(15,23,42,.56)" />
-  <text x="515" y="288" text-anchor="middle" class="caption">Repositories: DoAnHeThongNhung, ThucHanhGTMT, TruyenThongSo, TruyenThongKhongDay.</text>
+  <rect x="70" y="269" width="960" height="24" rx="12" fill="rgba(15,23,42,.56)" />
+  <text x="550" y="287" text-anchor="middle" class="caption">DoAnHeThongNhung, ThucHanhGTMT, TruyenThongSo, TruyenThongKhongDay</text>
 </svg>
