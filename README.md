@@ -6,9 +6,9 @@
 
 ## About
 
-I study Electronics and Telecommunications Engineering at VNUHCM - University of Science. My projects include Verilog RTL verification and Synopsys physical design, embedded Linux on Cyclone V, STM32 and ESP32 sensor telemetry, and machine learning for images and radio signals.
+I study Electronics and Telecommunications Engineering at VNUHCM - University of Science. My coursework includes Verilog RTL verification and Synopsys physical design. My projects use embedded Linux on Cyclone V, STM32 and ESP32 for sensor telemetry, and machine learning for images and radio signals.
 
-I am seeking internships in integrated circuit design, semiconductors, embedded electronics, machine learning, or computer vision.
+I am seeking entry-level engineering roles in integrated circuit design, semiconductors, embedded electronics, machine learning, or computer vision.
 
 ## Featured Repositories
 
@@ -50,7 +50,7 @@ Compared a random forest using 18 signal-processing features with a PyTorch 1D c
 
 ## Contact
 
-- [luonghailong.work@gmail.com](mailto:luonghailong.work@gmail.com) and +84 988 114 708
+- [luonghailong.work@gmail.com](mailto:luonghailong.work@gmail.com) and [Zalo](https://zalo.me/84988114708) at +84 988 114 708
 - [LinkedIn](https://www.linkedin.com/in/lhlizdabezt), [YouTube](https://www.youtube.com/@lhlizdabezt), [Instagram](https://www.instagram.com/lhlizdabezt), [Facebook](https://www.facebook.com/wageseadrake), and [TikTok](https://www.tiktok.com/@wageseadrake)
 
 [Resume source (Typst)](resume/Luong_Hai_Long_CV.typ) and [portfolio guide](docs/PORTFOLIO_GUIDE.md)

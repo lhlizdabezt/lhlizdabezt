@@ -16,7 +16,7 @@ The [resume PDF](../resume/Luong_Hai_Long_CV.pdf) was built with Typst 0.15.1, T
 ```powershell
 git clone https://github.com/lhlizdabezt/lhlizdabezt.git
 cd lhlizdabezt
-typst compile --pdf-standard a-2a,ua-1 resume/Luong_Hai_Long_CV.typ resume/Luong_Hai_Long_CV.pdf
+typst compile --pdf-standard a-2u resume/Luong_Hai_Long_CV.typ resume/Luong_Hai_Long_CV.pdf
 git diff --check
 ```
 
