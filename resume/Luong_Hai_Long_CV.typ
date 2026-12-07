@@ -72,7 +72,7 @@ Electronics and telecommunications engineering student with projects in Verilog,
   [Sep 2022 – Present],
 )
 #v(2pt)
-Bachelor of Engineering, Electronics and Telecommunications Engineering (English-taught program)
+Bachelor of Science in Electronics and Telecommunications Engineering (High-Quality Program)
 
 == Experience
 #chiline()
