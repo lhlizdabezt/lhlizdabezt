@@ -1,3 +1,3 @@
 # Entry-level engineering resume
 
-The one-page resume clarifies the ASIC verification results, records the SPI project from July to August 2026, and adds held-out test results for the modulation classifier. The release includes a tagged PDF and editable ChiCV Typst source.
+Updates the one-page ChiCV resume with a professional summary, clearer project contributions, and technical skills organized for entry-level engineering roles. The release includes the canonical tagged PDF and its editable Typst source.

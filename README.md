@@ -6,9 +6,9 @@
 
 ## About
 
-I study Electronics and Telecommunications Engineering at VNUHCM - University of Science. My coursework includes Verilog RTL verification and Synopsys physical design. My projects use embedded Linux on Cyclone V, STM32 and ESP32 for sensor telemetry, and machine learning for images and radio signals.
+I study Electronics and Telecommunications Engineering at the University of Science, Vietnam National University Ho Chi Minh City. In coursework, I have verified Verilog RTL using Synopsys tools, worked on embedded systems with Cyclone V and STM32, and evaluated computer vision and machine learning models.
 
-I am seeking entry-level engineering roles in integrated circuit design, semiconductors, embedded electronics, machine learning, or computer vision.
+I am seeking entry-level roles in integrated circuit design and verification, semiconductor engineering, embedded systems, machine learning, or computer vision.
 
 ## Featured Repositories
 
