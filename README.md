@@ -28,7 +28,7 @@ Wrote the Verilog RTL and self-checking testbench for a 16-word by 8-bit synchro
 
 Our five-person team used a Linux TCP service to receive text over Ethernet from PC and Android clients. The service wrote the display commands through the HPS-to-FPGA bridge to drive six seven-segment displays on the DE10-Standard.
 
-<a href="https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.9/assets/20260420_155346.jpg"><img src="assets/cyclone-v-board-preview.jpg" width="480" alt="DE10-Standard board showing the FPGA-driven seven-segment output" /></a>
+<a href="https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.10/assets/20260420_155346.jpg"><img src="assets/cyclone-v-board-preview.jpg" width="480" alt="DE10-Standard board showing the FPGA-driven seven-segment output" /></a>
 
 ### [AgriEye ESP32-CAM Prototype](https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation)
 
@@ -50,7 +50,7 @@ Compared a random forest using 18 signal-processing features with a PyTorch 1D c
 
 ## Contact
 
-- [luonghailong.work@gmail.com](mailto:luonghailong.work@gmail.com) and [Zalo](https://zalo.me/84988114708) at +84 988 114 708
+- [luonghailong.work@gmail.com](mailto:luonghailong.work@gmail.com) and [+84 988 114 708](tel:+84988114708) on [WhatsApp](https://wa.me/84988114708) and [Zalo](https://zalo.me/84988114708)
 - [LinkedIn](https://www.linkedin.com/in/lhlizdabezt), [YouTube](https://www.youtube.com/@lhlizdabezt), [Instagram](https://www.instagram.com/lhlizdabezt), [Facebook](https://www.facebook.com/wageseadrake), and [TikTok](https://www.tiktok.com/@wageseadrake)
 
 [Resume source (Typst)](resume/Luong_Hai_Long_CV.typ) and [portfolio guide](docs/PORTFOLIO_GUIDE.md)

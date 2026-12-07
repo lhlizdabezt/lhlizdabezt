@@ -1,3 +1,3 @@
 # Entry-level engineering resume
 
-The one-page resume specifies the scope of RTL and formal verification, the BioHub bench recovery check, and the AgriEye field evaluation. It also records the repair technician role to the month. The release provides the selectable PDF and editable ChiCV Typst source.
+The one-page resume clarifies the ASIC verification results, records the SPI project from July to August 2026, and adds held-out test results for the modulation classifier. The release includes a tagged PDF and editable ChiCV Typst source.

@@ -59,10 +59,10 @@
   #link("https://www.linkedin.com/in/lhlizdabezt")[linkedin.com/in/lhlizdabezt]
 ]
 
-== Professional Summary
+== Summary
 #chiline()
 
-Electronics and telecommunications engineering student with Verilog, FPGA, and Python projects. Seeking entry-level roles in digital IC design, semiconductors, embedded systems, machine learning, or computer vision.
+Electronics and telecommunications engineering student with coursework in Verilog RTL design and verification, FPGA systems, and Python computer vision. Seeking entry-level engineering roles in integrated circuits, semiconductors, embedded firmware, machine learning, or computer vision.
 
 == Education
 #chiline()
@@ -84,7 +84,7 @@ Bachelor of Science in Electronics and Telecommunications Engineering (High-Qual
   [Jan 2026 – Apr 2026],
   role: [Engineering Intern, Quality Control and Warranty Service],
 )[
-  - Logged appliance printed circuit board (PCB) inspection findings during a 400-hour internship and assisted with supervised post-repair functional and device connectivity tests.
+  - Recorded PCB faults and inspection findings during a 400-hour appliance service internship. Assisted with supervised post-repair functional and device connectivity tests.
 ]
 
 #entry(
@@ -92,7 +92,7 @@ Bachelor of Science in Electronics and Telecommunications Engineering (High-Qual
   [Dec 2023 – Dec 2025],
   role: [Repair Technician (Part-Time)],
 )[
-  - Diagnosed power, display, storage, and thermal faults in phones and PCs. Replaced components and ran functional checks before returning devices to customers.
+  - Diagnosed power, display, storage, and thermal faults in phones and PCs. Replaced faulty components and verified device operation before customer handoff.
 ]
 
 #entry(
@@ -100,7 +100,7 @@ Bachelor of Science in Electronics and Telecommunications Engineering (High-Qual
   [Nov 2023 – Jul 2024],
   role: [Technical Team Member],
 )[
-  - Assembled and debugged boards for robotics and IoT prototypes. Wrote C and Lua routines for sensor checks and traced wiring, power, and firmware faults.
+  - Assembled circuit boards for student robotics and IoT prototypes. Wrote C and Lua sensor test routines and traced wiring, power, and firmware faults during bring-up.
 ]
 
 == Projects
@@ -112,25 +112,25 @@ Bachelor of Science in Electronics and Telecommunications Engineering (High-Qual
   )[*Dual-Port RAM ASIC Design*],
   [Jul 2026],
 )[
-  - Wrote the Verilog RTL and testbench for a 16-word, 8-bit dual-port RAM on a four-person team. Passed 12/12 VCS RTL checks and matched 160/160 Formality compare points after both synthesis and routing.
+  - Wrote Verilog RTL and a self-checking testbench for a 16-word by 8-bit dual-port RAM on a four-person team. Passed 12 VCS checks and matched 160 Formality compare points in each of two equivalence runs.
 ]
 
 #entry(
   link(
     "https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory",
   )[*8-Bit SPI Master ASIC Design*],
-  [Aug 2026],
+  [Jul 2026 – Aug 2026],
 )[
-  - Co-developed an 8-bit, full-duplex SPI Mode 0 master in Verilog with one teammate. Verified eight directed transactions in VCS at RTL and with post-route SDF timing.
+  - Co-developed an 8-bit, full-duplex SPI Mode 0 master in Verilog. All eight directed VCS tests passed at RTL and in post-route simulation with SDF timing annotation.
 ]
 
 #entry(
   link(
     "https://github.com/lhlizdabezt/DoAnHeThongNhung",
-  )[*Cyclone V FPGA Ethernet Controller*],
+  )[*Cyclone V SoC FPGA Ethernet Controller*],
   [Jan 2026 – Apr 2026],
 )[
-  - Integrated a Cyclone V Ethernet prototype with a five-person team. Routed PC and Android TCP commands through embedded Linux and the HPS-to-FPGA bridge to drive six seven-segment displays.
+  - Integrated a Cyclone V Ethernet prototype on a five-person team. Used embedded Linux and the HPS-to-FPGA bridge to route TCP commands from PC and Android clients to six seven-segment displays.
 ]
 
 #entry(
@@ -139,7 +139,7 @@ Bachelor of Science in Electronics and Telecommunications Engineering (High-Qual
   )[*BioHub Sensor Telemetry*],
   [Nov 2026 – Dec 2026],
 )[
-  - Linked STM32 and ESP32 with a dual-port Python serial bridge. Logged five channels to CSV, relayed them to a local Wi-Fi dashboard, and verified STM32 telemetry recovery after a restart.
+  - Built a dual-port Python serial bridge for STM32 and ESP32. Logged five sensor channels to CSV and relayed readings to a local Wi-Fi dashboard. Verified STM32 telemetry recovery after restart.
 ]
 
 #entry(
@@ -148,31 +148,31 @@ Bachelor of Science in Electronics and Telecommunications Engineering (High-Qual
   )[*Vietnamese License Plate Recognition*],
   [Jan 2026 – Apr 2026],
 )[
-  - Co-developed a Python/OpenCV desktop app with FastALPR OCR and a networked gate demo on a seven-person team. The YOLO plate detector reached 99.45% mAP at 0.50 IoU on the validation split.
+  - Co-developed a Python/OpenCV app with FastALPR OCR and a LAN gate demo on a seven-person team. The YOLO plate detector achieved 99.45% mAP at 0.50 IoU on the validation split.
 ]
 
 #entry(
   link(
-    "https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation",
-  )[*AgriEye ESP32-CAM Plant-Leaf Classification*],
+    "https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification",
+  )[*Automatic Modulation Classification*],
   [Aug 2026],
 )[
-  - Integrated TensorFlow Lite Micro on ESP32-CAM in a three-person team. Evaluated a 38-class INT8 model on held-out field images and withheld it after it scored 16.41% accuracy.
+  - Combined a scikit-learn random forest and a PyTorch 1D CNN for six modulation classes. The hybrid achieved 73.48% accuracy and 73.40% macro F1 on 1,320 held-out synthetic I/Q frames.
 ]
 
 == Technical Skills
 #chiline()
 
 #skill(
-  [Digital IC and ASIC Design:],
-  [Verilog, RTL verification, logic synthesis, formal equivalence, static timing analysis],
+  [ASIC Design and Verification:],
+  [Verilog, RTL testbenches, logic synthesis, formal equivalence, static timing analysis],
 ) \
 #skill(
   [EDA Tools:],
   [Synopsys VCS, Design Compiler, Formality, IC Compiler II, Quartus Prime, LTspice],
 ) \
 #skill(
-  [FPGA and Firmware:],
+  [Embedded and FPGA:],
   [VHDL, Cyclone V, STM32, ESP32, embedded Linux, UART, I2C, SPI, BLE, TCP/IP],
 ) \
 #skill(
