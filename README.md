@@ -16,7 +16,7 @@ I am seeking entry-level engineering roles in integrated circuit design, semicon
 
 Co-developed an 8-bit, full-duplex SPI Mode 0 master in Verilog on a two-person team. The design passed eight directed transactions in RTL and post-route simulation. Synopsys Formality matched 46 compare points after synthesis and after place and route.
 
-<a href="https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.1/assets/spi-master-layout.png"><img src="assets/spi-master-layout-crop.png" width="360" alt="Synopsys IC Compiler II routed layout for the SPI master course design" /></a>
+<a href="https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.2/assets/spi-master-layout.png"><img src="assets/spi-master-layout-crop.png" width="360" alt="Synopsys IC Compiler II routed layout for the SPI master course design" /></a>
 
 ### [Synchronous Dual-Port RAM](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design)
 

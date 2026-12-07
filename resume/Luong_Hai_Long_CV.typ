@@ -62,7 +62,7 @@
 == Professional Summary
 #chiline()
 
-Electronics and telecommunications engineering student with projects in Verilog, C, and Python. Seeking entry-level roles in digital IC design, semiconductors, embedded electronics, machine learning, and computer vision.
+Electronics and telecommunications engineering student with Verilog, FPGA, and Python projects. Seeking entry-level roles in digital IC design, semiconductors, embedded systems, machine learning, or computer vision.
 
 == Education
 #chiline()
@@ -84,15 +84,15 @@ Bachelor of Science in Electronics and Telecommunications Engineering (High-Qual
   [Jan 2026 – Apr 2026],
   role: [Engineering Intern, Quality Control and Warranty Service],
 )[
-  - Documented appliance PCB inspection findings during a 400-hour placement. Assisted with post-repair functional testing and app-to-device connectivity checks under supervision.
+  - Logged appliance printed circuit board (PCB) inspection findings during a 400-hour internship and assisted with supervised post-repair functional and device connectivity tests.
 ]
 
 #entry(
   [*Anh Trung Smartphone Store*],
-  [2023 – 2025],
+  [Dec 2023 – Dec 2025],
   role: [Repair Technician (Part-Time)],
 )[
-  - Isolated power, display, storage, and thermal faults in phones and PCs. Replaced components and verified device operation with post-repair tests.
+  - Diagnosed power, display, storage, and thermal faults in phones and PCs. Replaced components and ran functional checks before returning devices to customers.
 ]
 
 #entry(
@@ -100,7 +100,7 @@ Bachelor of Science in Electronics and Telecommunications Engineering (High-Qual
   [Nov 2023 – Jul 2024],
   role: [Technical Team Member],
 )[
-  - Assembled and brought up circuit boards for robotics and IoT prototypes. Wrote C and Lua routines to test sensors and diagnose wiring, power, and firmware faults.
+  - Assembled and debugged boards for robotics and IoT prototypes. Wrote C and Lua routines for sensor checks and traced wiring, power, and firmware faults.
 ]
 
 == Projects
@@ -112,7 +112,7 @@ Bachelor of Science in Electronics and Telecommunications Engineering (High-Qual
   )[*Dual-Port RAM ASIC Design*],
   [Jul 2026],
 )[
-  - Developed a 16-word, 8-bit synchronous Verilog RAM and self-checking testbench on a four-person team. Passed 12 of 12 VCS checks and 160 of 160 Formality compare points after synthesis and routing.
+  - Wrote the Verilog RTL and testbench for a 16-word, 8-bit dual-port RAM on a four-person team. Passed 12/12 VCS RTL checks and matched 160/160 Formality compare points after both synthesis and routing.
 ]
 
 #entry(
@@ -121,7 +121,7 @@ Bachelor of Science in Electronics and Telecommunications Engineering (High-Qual
   )[*8-Bit SPI Master ASIC Design*],
   [Aug 2026],
 )[
-  - Co-developed a full-duplex SPI Mode 0 master in Verilog with one teammate. Verified eight directed transactions in VCS at RTL and in post-route simulation with SDF timing annotation.
+  - Co-developed an 8-bit, full-duplex SPI Mode 0 master in Verilog with one teammate. Verified eight directed transactions in VCS at RTL and with post-route SDF timing.
 ]
 
 #entry(
@@ -130,7 +130,7 @@ Bachelor of Science in Electronics and Telecommunications Engineering (High-Qual
   )[*Cyclone V FPGA Ethernet Controller*],
   [Jan 2026 – Apr 2026],
 )[
-  - Co-developed a DE10-Standard prototype on a five-person team. Routed PC and Android TCP commands through embedded Linux and the HPS-to-FPGA bridge to six seven-segment displays.
+  - Integrated a Cyclone V Ethernet prototype with a five-person team. Routed PC and Android TCP commands through embedded Linux and the HPS-to-FPGA bridge to drive six seven-segment displays.
 ]
 
 #entry(
@@ -139,7 +139,7 @@ Bachelor of Science in Electronics and Telecommunications Engineering (High-Qual
   )[*BioHub Sensor Telemetry*],
   [Nov 2026 – Dec 2026],
 )[
-  - Integrated STM32 and ESP32 telemetry over a two-port Python serial bridge. Bench-tested CSV logging, a local Wi-Fi dashboard, and recovery of five readings after restarting the bridge.
+  - Linked STM32 and ESP32 with a dual-port Python serial bridge. Logged five channels to CSV, relayed them to a local Wi-Fi dashboard, and verified STM32 telemetry recovery after a restart.
 ]
 
 #entry(
@@ -148,7 +148,7 @@ Bachelor of Science in Electronics and Telecommunications Engineering (High-Qual
   )[*Vietnamese License Plate Recognition*],
   [Jan 2026 – Apr 2026],
 )[
-  - Co-developed an OpenCV desktop app with FastALPR OCR and a LAN gate demo on a seven-person team. The YOLO plate detector reached 99.45% mAP at 0.50 IoU on the validation set.
+  - Co-developed a Python/OpenCV desktop app with FastALPR OCR and a networked gate demo on a seven-person team. The YOLO plate detector reached 99.45% mAP at 0.50 IoU on the validation split.
 ]
 
 #entry(
@@ -157,7 +157,7 @@ Bachelor of Science in Electronics and Telecommunications Engineering (High-Qual
   )[*AgriEye ESP32-CAM Plant-Leaf Classification*],
   [Aug 2026],
 )[
-  - Integrated 38-class inference on ESP32-CAM using TensorFlow Lite Micro on a three-person team. Withheld the INT8 candidate after accuracy fell from 91.60% on clean data to 16.41% on held-out field images.
+  - Integrated TensorFlow Lite Micro on ESP32-CAM in a three-person team. Evaluated a 38-class INT8 model on held-out field images and withheld it after it scored 16.41% accuracy.
 ]
 
 == Technical Skills
