@@ -1,3 +1,5 @@
 # Entry-level engineering resume
 
-Updates the one-page ChiCV resume with a professional summary, clearer project contributions, and technical skills organized for entry-level engineering roles. The release includes the canonical tagged PDF and its editable Typst source.
+The one-page ChiCV resume now leads with digital IC design, embedded firmware, and Python model evaluation. The project entries give verification counts and validation conditions. Repair experience dates use the year-level precision supported by the available record.
+
+Download `Luong_Hai_Long_CV.pdf` from this release. The editable Typst source is in `resume/`.
