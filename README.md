@@ -6,21 +6,21 @@
 
 ## About
 
-I study Electronics and Telecommunications Engineering at the University of Science, Vietnam National University Ho Chi Minh City. My projects include Verilog RTL and Synopsys Formality for digital IC design, a Cyclone V Ethernet controller, and STM32 and ESP32 sensor telemetry. I have also worked on YOLO license plate detection and PyTorch classification of synthetic radio signals.
+I study Electronics and Telecommunications Engineering at the University of Science, Vietnam National University Ho Chi Minh City. In my digital IC coursework, I wrote Verilog RTL and testbenches and used Synopsys Formality to check equivalence after synthesis and routing. My other projects include [BioHub sensor telemetry](https://github.com/lhlizdabezt/DoAnDienTuYSinh_STM32_MAX30100_LCD) and model evaluations for computer vision and radio signals.
 
 I am seeking entry-level roles in digital IC design and verification, semiconductors, embedded firmware, machine learning, or computer vision.
 
 ## Featured Repositories
 
-### [SPI Master ASIC Laboratory](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory)
+### [8-Bit SPI Master ASIC Design](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory)
 
-Co-developed an 8-bit, full-duplex SPI Mode 0 master in Verilog on a two-person team. The design passed eight directed transactions in RTL and post-route simulation. Synopsys Formality matched 46 compare points after synthesis and after place and route.
+Co-developed an 8-bit, full-duplex SPI Mode 0 master in Verilog on a two-person team. The 12.5 MHz default clock configuration passed eight directed transactions in RTL and post-route simulation. Synopsys Formality matched all 46 compare points after synthesis and routing.
 
 <a href="https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.2/assets/spi-master-layout.png"><img src="assets/spi-master-layout-crop.png" width="360" alt="Synopsys IC Compiler II routed layout for the SPI master course design" /></a>
 
-### [Synchronous Dual-Port RAM](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design)
+### [Synchronous Dual-Port RAM ASIC Design](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design)
 
-Wrote the Verilog RTL and self-checking testbench for a 16-word by 8-bit synchronous, read-first dual-port RAM in a four-person course project. The design passed 12 RTL checks, and Synopsys Formality matched 160 compare points after synthesis and after place and route. The [semiconductor coursework report](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/tree/v1.0.5/coursework/semiconductor-device-analysis) covers 11 analyses of devices and CMOS timing.
+Co-developed the Verilog RTL and self-checking testbench for a 16-word by 8-bit synchronous, read-first dual-port RAM on a four-person team. The design passed 12 RTL checks, and Synopsys Formality matched all 160 compare points after synthesis and routing. The [semiconductor coursework report](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/tree/v1.0.5/coursework/semiconductor-device-analysis) covers 11 analyses of devices and CMOS timing.
 
 <a href="https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/blob/v1.0.4/assets/dual-port-ram-layout.png"><img src="assets/dual-port-ram-layout-crop.png" width="360" alt="Synopsys IC Compiler II layout for the 16-word dual-port RAM course design" /></a>
 
@@ -50,7 +50,7 @@ Compared a random forest using 18 signal-processing features with a PyTorch 1D c
 
 ## Contact
 
-- [luonghailong.work@gmail.com](mailto:luonghailong.work@gmail.com) and [+84 988 114 708](tel:+84988114708) on [WhatsApp](https://wa.me/84988114708) and [Zalo](https://zalo.me/84988114708)
-- [LinkedIn](https://www.linkedin.com/in/lhlizdabezt), [YouTube](https://www.youtube.com/@lhlizdabezt), [Instagram](https://www.instagram.com/lhlizdabezt), [Facebook](https://www.facebook.com/wageseadrake), and [TikTok](https://www.tiktok.com/@wageseadrake)
+- [luonghailong.work@gmail.com](mailto:luonghailong.work@gmail.com), [LinkedIn](https://www.linkedin.com/in/lhlizdabezt), and [+84 988 114 708](tel:+84988114708)
+- [WhatsApp](https://wa.me/84988114708), [Zalo](https://zalo.me/84988114708), [YouTube](https://www.youtube.com/@lhlizdabezt), [Instagram](https://www.instagram.com/lhlizdabezt), [Facebook](https://www.facebook.com/wageseadrake), and [TikTok](https://www.tiktok.com/@wageseadrake)
 
 [Resume source (Typst)](resume/Luong_Hai_Long_CV.typ) and [portfolio guide](docs/PORTFOLIO_GUIDE.md)
