@@ -6,7 +6,7 @@
 
 ## About
 
-I study Electronics and Telecommunications Engineering at the University of Science, Vietnam National University Ho Chi Minh City. In coursework, I have verified Verilog RTL using Synopsys tools, worked on embedded systems with Cyclone V and STM32, and evaluated computer vision and machine learning models.
+I study Electronics and Telecommunications Engineering at the University of Science, Vietnam National University Ho Chi Minh City. My coursework covers Verilog RTL design and formal equivalence in Synopsys tools, embedded Linux on Cyclone V, and computer vision with YOLO and OCR. I have also built Python tooling for STM32 and ESP32 sensor telemetry.
 
 I am seeking entry-level roles in integrated circuit design and verification, semiconductor engineering, embedded systems, machine learning, or computer vision.
 

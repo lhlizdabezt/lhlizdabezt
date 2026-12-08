@@ -54,7 +54,7 @@
 == Professional Summary
 #chiline()
 
-Electronics and telecommunications engineering student with project experience in digital integrated circuit (IC) design, embedded firmware, and Python model evaluation. Seeking entry-level roles in semiconductor engineering, embedded electronics, machine learning, or computer vision.
+Electronics and telecommunications engineering student with project experience in Verilog RTL, embedded firmware, and Python machine learning. Seeking entry-level roles in digital IC design and verification, semiconductor engineering, embedded systems, machine learning, or computer vision.
 
 == Education
 #chiline()
@@ -64,7 +64,7 @@ Electronics and telecommunications engineering student with project experience i
   [Sep 2022 – Present],
 )
 #v(2pt)
-Bachelor of Science in Electronics and Telecommunications Engineering (High-Quality Program)
+Bachelor of Science in Electronics and Telecommunications Engineering, High-Quality Program
 
 == Projects
 #chiline()
@@ -73,42 +73,42 @@ Bachelor of Science in Electronics and Telecommunications Engineering (High-Qual
   link("https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design")[*Dual-Port RAM ASIC Design*],
   [Jul 2026],
 )[
-  - Developed Verilog RTL and a self-checking testbench for a 16-word, 8-bit dual-port RAM on a four-person team. Passed 12/12 VCS checks and matched 160/160 Formality compare points after synthesis and routing.
+  - Designed a 16-word, 8-bit dual-port RAM and a self-checking Verilog testbench on a four-person team. Passed 12 VCS checks and matched all 160 Formality points after synthesis and again after routing.
 ]
 
 #entry(
   link("https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory")[*8-Bit SPI Master ASIC Design*],
   [Jul 2026 – Aug 2026],
 )[
-  - Co-developed a full-duplex Verilog SPI Mode 0 master with a 12.5 MHz serial clock. Verified 8/8 directed VCS transactions at RTL and after routing with SDF timing annotation.
+  - Co-designed a full-duplex Verilog SPI Mode 0 master with a 12.5 MHz serial clock. Verified eight directed transactions in VCS at RTL and after routing with SDF back-annotation.
 ]
 
 #entry(
-  link("https://github.com/lhlizdabezt/DoAnHeThongNhung")[*Cyclone V SoC FPGA Ethernet Controller*],
+  link("https://github.com/lhlizdabezt/DoAnHeThongNhung")[*Cyclone V FPGA/SoC Ethernet Controller*],
   [Jan 2026 – Apr 2026],
 )[
-  - Integrated a TCP service on embedded Linux with VHDL peripherals on a five-person team. Routed text from PC and Android clients through the HPS-to-FPGA bridge to six seven-segment displays.
+  - Integrated an embedded Linux TCP server with Quartus-built VHDL peripherals on a five-person team. Verified PC and Android control of six seven-segment displays through the HPS-to-FPGA bridge.
 ]
 
 #entry(
   link("https://github.com/lhlizdabezt/DoAnDienTuYSinh_STM32_MAX30100_LCD")[*BioHub Embedded Sensor Telemetry*],
   [Nov 2026 – Dec 2026],
 )[
-  - Built a two-port Python serial bridge for STM32 and ESP32. Logged five signals to CSV, streamed data to an ESP32 Wi-Fi dashboard, and verified STM32 telemetry recovery after a bridge restart.
+  - Built a Python serial bridge to log five readings from STM32 and ESP32 to CSV and stream them to an ESP32 Wi-Fi dashboard. Passed all four bridge tests on Windows and confirmed recovery after restart.
 ]
 
 #entry(
   link("https://github.com/lhlizdabezt/NhapMonAI")[*Vietnamese License Plate Recognition*],
   [Jan 2026 – Apr 2026],
 )[
-  - Co-developed a Python/OpenCV desktop app with FastALPR OCR and a LAN gate demo on a seven-person team. The YOLO detector achieved 99.45% mean average precision at 0.50 IoU on validation data.
+  - Co-developed the Python/OpenCV desktop app and LAN gate demo on a seven-person team. Combined FastALPR OCR with a YOLO detector that reached 99.45% mAP at 0.50 IoU on the validation set.
 ]
 
 #entry(
   link("https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification")[*Automatic Modulation Classification*],
   [Aug 2026],
 )[
-  - Fused predictions from a scikit-learn random forest and a PyTorch 1D CNN for six modulation classes. Achieved 73.48% accuracy and 73.40% macro F1 on 1,320 held-out synthetic I/Q frames.
+  - Combined a scikit-learn random forest and a PyTorch 1D CNN using validation-selected weights. Classified six modulation types with 73.48% accuracy and 73.40% macro F1 on 1,320 held-out synthetic I/Q frames.
 ]
 
 == Experience
@@ -119,7 +119,7 @@ Bachelor of Science in Electronics and Telecommunications Engineering (High-Qual
   [Jan 2026 – Apr 2026],
   role: [Engineering Intern, Quality Control and Warranty Service],
 )[
-  - Documented printed circuit board (PCB) faults during a 400-hour appliance service internship. Supported supervised post-repair functional tests and device-to-app connectivity checks.
+  - Logged appliance faults and inspected power and control PCBs during a 400-hour internship. Supported supervised post-repair functional and app-to-device connectivity checks.
 ]
 
 #entry(
@@ -127,7 +127,7 @@ Bachelor of Science in Electronics and Telecommunications Engineering (High-Qual
   [2023 – 2025],
   role: [Repair Technician (Part-Time)],
 )[
-  - Diagnosed power, display, storage, and thermal faults in phones and PCs. Replaced failed components and verified device operation before customer handoff.
+  - Isolated power, display, storage, and thermal faults in phones and PCs. Replaced faulty components and tested repairs before returning devices to customers.
 ]
 
 #entry(
@@ -135,14 +135,14 @@ Bachelor of Science in Electronics and Telecommunications Engineering (High-Qual
   [Nov 2023 – Jul 2024],
   role: [Technical Team Member],
 )[
-  - Assembled circuit boards for robotics and IoT prototypes. Used C and Lua test routines to check device behavior and traced wiring, power, and firmware faults during board bring-up.
+  - Assembled circuit boards for robotics and IoT prototypes and used C and Lua test routines to isolate sensor wiring, power, and firmware faults during board bring-up.
 ]
 
 == Technical Skills
 #chiline()
 
 *Digital IC Design* — Verilog RTL, synthesis, formal equivalence, place and route, static timing analysis \
-*EDA Tools* — Synopsys VCS, Design Compiler, Formality, IC Compiler II, Quartus Prime, LTspice \
-*Embedded and FPGA* — VHDL, Cyclone V, STM32, ESP32, embedded Linux, UART, I2C, SPI, BLE, TCP/IP \
-*Machine Learning and Computer Vision* — PyTorch, scikit-learn, YOLO, OpenCV, OCR \
+*EDA and Simulation* — Synopsys VCS, Design Compiler, Formality, IC Compiler II, Quartus Prime, LTspice \
+*Embedded and FPGA* — STM32, ESP32, Cyclone V, VHDL, embedded Linux, UART, I2C, SPI, BLE, TCP/IP \
+*Machine Learning and Vision* — PyTorch, scikit-learn, YOLO, OpenCV, optical character recognition (OCR) \
 *Programming and Tools* — C, C++, Python, MATLAB, Git, Jupyter, Kaggle

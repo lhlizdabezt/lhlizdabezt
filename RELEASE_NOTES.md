@@ -1,5 +1,5 @@
 # Entry-level engineering resume
 
-The one-page ChiCV resume now leads with digital IC design, embedded firmware, and Python model evaluation. The project entries give verification counts and validation conditions. Repair experience dates use the year-level precision supported by the available record.
+The one-page ChiCV resume adds the BioHub telemetry project and distinguishes RTL simulation, SDF-annotated post-route simulation, and formal equivalence. It preserves the team and dataset context for the embedded, machine learning, and computer vision projects.
 
-Download `Luong_Hai_Long_CV.pdf` from this release. The editable Typst source is in `resume/`.
+Download the attached resume PDF. The editable Typst source is in `resume/`.
