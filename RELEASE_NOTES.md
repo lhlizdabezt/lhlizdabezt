@@ -1,5 +1,5 @@
 # Entry-level engineering resume
 
-The one-page ChiCV resume adds the BioHub telemetry project and distinguishes RTL simulation, SDF-annotated post-route simulation, and formal equivalence. It preserves the team and dataset context for the embedded, machine learning, and computer vision projects.
+The one-page ChiCV resume places technical skills before projects and uses the documented verification counts and model evaluation conditions. The profile also links directly to the semiconductor device and CMOS timing coursework.
 
-Download the attached resume PDF. The editable Typst source is in `resume/`.
+Download the attached `Luong_Hai_Long_CV.pdf`. The editable Typst source is in `resume/`.

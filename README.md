@@ -6,9 +6,9 @@
 
 ## About
 
-I study Electronics and Telecommunications Engineering at the University of Science, Vietnam National University Ho Chi Minh City. My coursework covers Verilog RTL design and formal equivalence in Synopsys tools, embedded Linux on Cyclone V, and computer vision with YOLO and OCR. I have also built Python tooling for STM32 and ESP32 sensor telemetry.
+I study Electronics and Telecommunications Engineering at the University of Science, Vietnam National University Ho Chi Minh City. My projects include Verilog RTL and Synopsys Formality for digital IC design, a Cyclone V Ethernet controller, and STM32 and ESP32 sensor telemetry. I have also worked on YOLO license plate detection and PyTorch classification of synthetic radio signals.
 
-I am seeking entry-level roles in integrated circuit design and verification, semiconductor engineering, embedded systems, machine learning, or computer vision.
+I am seeking entry-level roles in digital IC design and verification, semiconductors, embedded firmware, machine learning, or computer vision.
 
 ## Featured Repositories
 
@@ -20,7 +20,7 @@ Co-developed an 8-bit, full-duplex SPI Mode 0 master in Verilog on a two-person 
 
 ### [Synchronous Dual-Port RAM](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design)
 
-Wrote the Verilog RTL and self-checking testbench for a 16-word by 8-bit synchronous, read-first dual-port RAM in a four-person course project. The design passed 12 RTL checks, and Synopsys Formality matched 160 compare points after synthesis and after place and route.
+Wrote the Verilog RTL and self-checking testbench for a 16-word by 8-bit synchronous, read-first dual-port RAM in a four-person course project. The design passed 12 RTL checks, and Synopsys Formality matched 160 compare points after synthesis and after place and route. The [semiconductor coursework report](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/tree/v1.0.5/coursework/semiconductor-device-analysis) covers 11 analyses of devices and CMOS timing.
 
 <a href="https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/blob/v1.0.4/assets/dual-port-ram-layout.png"><img src="assets/dual-port-ram-layout-crop.png" width="360" alt="Synopsys IC Compiler II layout for the 16-word dual-port RAM course design" /></a>
 

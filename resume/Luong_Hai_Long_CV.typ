@@ -1,8 +1,6 @@
-// Adapted from Alex Chi's ChiCV (MIT), https://github.com/skyzh/chicv/tree/ab26f3d340ce0aeb27a5cc21a296fce28f9446c7
-#set document(
-  title: "Luong Hai Long | Engineering Resume",
-  author: "Luong Hai Long",
-)
+// Adapted from skyzh/chicv (MIT), commit ab26f3d340ce0aeb27a5cc21a296fce28f9446c7.
+// https://github.com/skyzh/chicv
+#set document(title: "Luong Hai Long | Engineering Resume", author: "Luong Hai Long")
 #set page(paper: "a4", margin: (x: 14mm, y: 13mm))
 #set text(font: "Times New Roman", size: 11pt, lang: "en", region: "US", hyphenate: false)
 #set par(leading: 0.54em, spacing: 0.48em)
@@ -54,7 +52,7 @@
 == Professional Summary
 #chiline()
 
-Electronics and telecommunications engineering student with project experience in Verilog RTL, embedded firmware, and Python machine learning. Seeking entry-level roles in digital IC design and verification, semiconductor engineering, embedded systems, machine learning, or computer vision.
+Electronics and telecommunications engineering student seeking entry-level roles in digital integrated circuit design and verification, embedded firmware, machine learning, or computer vision.
 
 == Education
 #chiline()
@@ -64,7 +62,17 @@ Electronics and telecommunications engineering student with project experience i
   [Sep 2022 – Present],
 )
 #v(2pt)
-Bachelor of Science in Electronics and Telecommunications Engineering, High-Quality Program
+Bachelor of Science in Electronics and Telecommunications Engineering, High-Quality Program \
+*Coursework* | Electronic IC Design, Computer Memory, Embedded Systems, Digital Signal Processing
+
+== Technical Skills
+#chiline()
+
+*Digital IC Design* | Verilog RTL, testbenches, synthesis, formal equivalence, place and route, static timing analysis \
+*EDA and Circuits* | Synopsys VCS, Design Compiler, Formality, IC Compiler II, Quartus Prime, LTspice, CMOS \
+*Embedded and FPGA* | STM32, ESP32, Cyclone V, VHDL, embedded Linux, UART, I2C, SPI, BLE, TCP/IP \
+*Machine Learning and Vision* | PyTorch, scikit-learn, YOLO, OpenCV, optical character recognition (OCR) \
+*Programming and Tools* | C, C++, Python, MATLAB, Git, Jupyter, Kaggle
 
 == Projects
 #chiline()
@@ -73,42 +81,42 @@ Bachelor of Science in Electronics and Telecommunications Engineering, High-Qual
   link("https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design")[*Dual-Port RAM ASIC Design*],
   [Jul 2026],
 )[
-  - Designed a 16-word, 8-bit dual-port RAM and a self-checking Verilog testbench on a four-person team. Passed 12 VCS checks and matched all 160 Formality points after synthesis and again after routing.
+  - Implemented a 16-word, 8-bit dual-port RAM and a self-checking Verilog testbench on a four-person team. Passed 12/12 VCS checks and 160/160 Formality compare points after synthesis and after routing.
 ]
 
 #entry(
   link("https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory")[*8-Bit SPI Master ASIC Design*],
   [Jul 2026 – Aug 2026],
 )[
-  - Co-designed a full-duplex Verilog SPI Mode 0 master with a 12.5 MHz serial clock. Verified eight directed transactions in VCS at RTL and after routing with SDF back-annotation.
+  - Co-designed a 12.5 MHz, full-duplex SPI Mode 0 master in Verilog. Passed 8/8 directed VCS transactions at RTL and in post-route timing simulation with SDF back-annotation.
 ]
 
 #entry(
   link("https://github.com/lhlizdabezt/DoAnHeThongNhung")[*Cyclone V FPGA/SoC Ethernet Controller*],
   [Jan 2026 – Apr 2026],
 )[
-  - Integrated an embedded Linux TCP server with Quartus-built VHDL peripherals on a five-person team. Verified PC and Android control of six seven-segment displays through the HPS-to-FPGA bridge.
+  - Integrated an embedded Linux TCP server with Quartus-built VHDL peripherals on a five-person team. Demonstrated PC and Android control of six seven-segment displays over the HPS-to-FPGA bridge.
 ]
 
 #entry(
   link("https://github.com/lhlizdabezt/DoAnDienTuYSinh_STM32_MAX30100_LCD")[*BioHub Embedded Sensor Telemetry*],
-  [Nov 2026 – Dec 2026],
+  [Nov 2026],
 )[
-  - Built a Python serial bridge to log five readings from STM32 and ESP32 to CSV and stream them to an ESP32 Wi-Fi dashboard. Passed all four bridge tests on Windows and confirmed recovery after restart.
+  - Built a Python serial bridge and ESP32 Wi-Fi dashboard to display five STM32 and ESP32 sensor readings and log them to CSV. Passed four regression tests and verified telemetry recovery after a restart.
 ]
 
 #entry(
   link("https://github.com/lhlizdabezt/NhapMonAI")[*Vietnamese License Plate Recognition*],
   [Jan 2026 – Apr 2026],
 )[
-  - Co-developed the Python/OpenCV desktop app and LAN gate demo on a seven-person team. Combined FastALPR OCR with a YOLO detector that reached 99.45% mAP at 0.50 IoU on the validation set.
+  - Co-developed a Python/OpenCV desktop app and LAN demo on a seven-person team. Integrated FastALPR OCR with a YOLO plate detector that achieved 99.45% mAP at 0.50 IoU on the validation set.
 ]
 
 #entry(
   link("https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification")[*Automatic Modulation Classification*],
   [Aug 2026],
 )[
-  - Combined a scikit-learn random forest and a PyTorch 1D CNN using validation-selected weights. Classified six modulation types with 73.48% accuracy and 73.40% macro F1 on 1,320 held-out synthetic I/Q frames.
+  - Combined a scikit-learn random forest and a PyTorch 1D CNN with validation-selected weights. Classified six formats with 73.48% accuracy and 73.40% macro F1 on 1,320 held-out synthetic I/Q frames.
 ]
 
 == Experience
@@ -119,15 +127,15 @@ Bachelor of Science in Electronics and Telecommunications Engineering, High-Qual
   [Jan 2026 – Apr 2026],
   role: [Engineering Intern, Quality Control and Warranty Service],
 )[
-  - Logged appliance faults and inspected power and control PCBs during a 400-hour internship. Supported supervised post-repair functional and app-to-device connectivity checks.
+  - Documented appliance faults and inspected power and control PCBs during a 400-hour internship. Supported supervised post-repair functional and app-to-device connectivity checks.
 ]
 
 #entry(
   [*Anh Trung Smartphone Store*],
-  [2023 – 2025],
+  [Dec 2023 – Dec 2025],
   role: [Repair Technician (Part-Time)],
 )[
-  - Isolated power, display, storage, and thermal faults in phones and PCs. Replaced faulty components and tested repairs before returning devices to customers.
+  - Diagnosed power, display, storage, and thermal faults in phones and computers. Replaced components and verified repairs with post-service functional tests.
 ]
 
 #entry(
@@ -135,14 +143,5 @@ Bachelor of Science in Electronics and Telecommunications Engineering, High-Qual
   [Nov 2023 – Jul 2024],
   role: [Technical Team Member],
 )[
-  - Assembled circuit boards for robotics and IoT prototypes and used C and Lua test routines to isolate sensor wiring, power, and firmware faults during board bring-up.
+  - Assembled circuit boards for robotics and IoT prototypes. Used C and Lua test routines to isolate sensor wiring, power, and firmware faults during board bring-up.
 ]
-
-== Technical Skills
-#chiline()
-
-*Digital IC Design* — Verilog RTL, synthesis, formal equivalence, place and route, static timing analysis \
-*EDA and Simulation* — Synopsys VCS, Design Compiler, Formality, IC Compiler II, Quartus Prime, LTspice \
-*Embedded and FPGA* — STM32, ESP32, Cyclone V, VHDL, embedded Linux, UART, I2C, SPI, BLE, TCP/IP \
-*Machine Learning and Vision* — PyTorch, scikit-learn, YOLO, OpenCV, optical character recognition (OCR) \
-*Programming and Tools* — C, C++, Python, MATLAB, Git, Jupyter, Kaggle
