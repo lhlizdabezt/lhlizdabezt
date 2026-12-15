@@ -1,5 +1,7 @@
-# Entry-level engineering resume
+# Engineering resume and portfolio
 
-The one-page ChiCV resume groups technical skills by discipline and places engineering experience before projects. The project descriptions give the verification scope and model evaluation conditions. The portfolio links to BioHub alongside its six featured repositories.
+The one-page resume covers two Verilog ASIC projects, embedded systems, and machine learning. The BioHub entry distinguishes USB CDC from USB-to-UART. The modulation classifier entry compares the ensemble with its CNN baseline on the same test split.
 
-Download the attached `Luong_Hai_Long_CV.pdf`. The editable Typst source is in `resume/`.
+The six projects on the profile link to circuit layouts, hardware photos, a license plate recognition demo, and the modulation classifier confusion matrix.
+
+Download the attached Luong_Hai_Long_CV.pdf.

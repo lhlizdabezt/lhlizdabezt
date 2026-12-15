@@ -15,7 +15,7 @@ The [resume PDF](../resume/Luong_Hai_Long_CV.pdf) was built with Typst 0.15.1, T
 
 ```powershell
 git clone https://github.com/lhlizdabezt/lhlizdabezt.git
-cd lhlizdabezt
+Set-Location lhlizdabezt
 typst compile --pdf-standard a-2u resume/Luong_Hai_Long_CV.typ resume/Luong_Hai_Long_CV.pdf
 git diff --check
 ```
@@ -24,8 +24,8 @@ After editing the source, verify that the PDF fits on one page, the text is sele
 
 ## FAQ
 
-**What do the IC results cover?** The projects report RTL, Formality, timing, and physical design evidence from an academic tool flow. The project reports document the scope of timing, design-rule, and layout-versus-schematic checks.
+**What do the IC results cover?** The public testbenches check 12 RAM operations and eight SPI transactions. Run each repository’s Icarus Verilog commands to reproduce the RTL checks. The course reports document separate Synopsys results for equivalence, timing, and layout. Repeating the physical design flow requires the campus libraries.
 
-**How should I compare the model results?** The license plate result measures detection on a validation split. The modulation classifier result uses a held-out synthetic test split. AgriEye reports a separate field assessment of its candidate embedded model.
+**How should I compare the model results?** The license plate result measures detection on a validation split. OCR character accuracy is a separate metric. The modulation classifier result uses a held-out synthetic test split. AgriEye reports a separate field assessment of its candidate embedded model.
 
 **Where can I reach Luong Hai Long?** Use the links in the [contact section](../README.md#contact).

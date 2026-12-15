@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" role="img" aria-labelledby="title desc">
   <title id="title">Engineering portfolio contact footer</title>
-  <desc id="desc">Open to internships in computer vision, machine learning, computer networks, and telecommunications.</desc>
+  <desc id="desc">Seeking entry-level roles in semiconductor design, embedded systems, machine learning, and computer vision.</desc>
   <style>
     .title { font: 700 26px Arial, Helvetica, sans-serif; fill: #f8fafc; }
     .body { font: 400 20px Arial, Helvetica, sans-serif; fill: #dbeafe; }
   </style>
   <rect width="1200" height="120" rx="22" fill="#123b50"/>
-  <text x="600" y="46" text-anchor="middle" class="title">Open to engineering internships</text>
-  <text x="600" y="82" text-anchor="middle" class="body">Computer Vision | Machine Learning | Computer Networks | Telecommunications</text>
+  <text x="600" y="46" text-anchor="middle" class="title">Open to entry-level engineering roles</text>
+  <text x="600" y="82" text-anchor="middle" class="body">IC Design and Verification | Embedded Electronics | Machine Learning | Computer Vision</text>
 </svg>
