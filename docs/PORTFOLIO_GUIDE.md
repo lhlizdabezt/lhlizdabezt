@@ -38,8 +38,16 @@ The open-source simulations check RTL behavior. The [SPI implementation notes](h
 | --- | --- | --- |
 | [Cyclone V](https://github.com/lhlizdabezt/DoAnHeThongNhung) | Follow the [worked example](https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.12/PROTOCOL.md) from `abc123` to six register writes. | The board demonstrates six displays on a local network. |
 | [AgriEye](https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation) | Compare the firmware model with the field evaluation of the 38-class INT8 candidate. | The candidate scored 16.41% on held-out field images. The team kept the previous model. |
-| [License plate recognition](https://github.com/lhlizdabezt/NhapMonAI) | Compare the detector validation results with the desktop demonstration. | The 99.45% mAP at 0.50 IoU measures plate localization. Character recognition needs its own evaluation. |
-| [Modulation classification](https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification) | Inspect the executed notebook and the six-class confusion matrix. | The ensemble gained 1.66 percentage points over the CNN on the same 1,320 held-out synthetic frames. |
+| [License plate recognition](https://github.com/lhlizdabezt/NhapMonAI) | Check the detector on 9,463 validation images with 13,712 annotated plates. | The 99.45% mAP at 0.50 IoU measures plate localization. Character recognition needs its own evaluation. |
+| [Modulation classification](https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification) | Inspect the executed notebook and the six-class confusion matrix. | The ensemble gained 1.67 percentage points over the CNN on the same 1,320 held-out synthetic frames. Calculate the gain from 22 additional correct predictions before rounding. |
+
+### Check the machine learning results without retraining
+
+1. Download [the modulation comparison](https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification/releases/download/v1.0.2/DEEPDSP-replay-v1.0.2.zip) and [the plate detector results](https://github.com/lhlizdabezt/NhapMonAI/releases/download/v1.1.5/YOLOv9s-validation-v1.1.5.zip). Extract each ZIP to a separate directory.
+2. With Python 3.10 or later, run `python qa/compare_predictions.py` from the modulation directory. Both classifiers were correct on 910 frames and both missed 312. The remaining 98 explain the difference in accuracy.
+3. Run `python scripts/check_detector_results.py` from the plate detector directory. Compare the final training epoch with the separate validation of the saved checkpoint. The values differ slightly, but both round to 99.45% mAP at 0.50 IoU.
+
+These scripts check saved results. Neither runs inference on new samples.
 
 ## Rebuild the resume
 
@@ -55,6 +63,6 @@ typst compile --pdf-standard a-2u resume/Luong_Hai_Long_CV.typ resume/Luong_Hai_
 
 **Do I need the hardware?** The RTL simulations run on a computer. Repeating the board demonstrations requires the hardware listed in the project guides.
 
-**How can I check the embedded sensor demo?** The [BioHub bench record](https://github.com/lhlizdabezt/DoAnDienTuYSinh_STM32_MAX30100_LCD/blob/v1.3.2/biohub/docs/bench-verification.md) describes the USB connections and the bridge restart test. It documents data transport. Sensor accuracy requires separate calibration.
+**How can I check the embedded sensor demo?** The [BioHub bench record](https://github.com/lhlizdabezt/DoAnDienTuYSinh_STM32_MAX30100_LCD/blob/v1.3.3/biohub/docs/bench-verification.md) describes the USB connections and the bridge restart test. It documents data transport. Sensor accuracy requires separate calibration.
 
 **Where is the current resume?** Download [Luong_Hai_Long_CV.pdf](../resume/Luong_Hai_Long_CV.pdf). The [contact section](../README.md#contact) lists email, phone, and social profiles.

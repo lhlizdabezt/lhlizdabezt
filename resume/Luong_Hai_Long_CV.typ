@@ -46,7 +46,7 @@
 == Professional Summary
 #chiline()
 
-Electronics student with experience in Verilog RTL, STM32 firmware, and PyTorch. Seeking entry-level roles in semiconductor design, ASIC verification, embedded systems, machine learning, or computer vision.
+Electronics engineering student with experience in Verilog RTL, STM32 firmware, and computer vision. Seeking entry-level roles in semiconductor design, ASIC verification, embedded systems, or machine learning.
 
 == Education
 #chiline()
@@ -63,7 +63,7 @@ Bachelor of Science in Electronics and Telecommunications Engineering, High-Qual
 == Technical Skills
 #chiline()
 
-*Digital IC Design* | Verilog RTL, VHDL, logic synthesis, formal equivalence checking, static timing analysis \
+*Digital IC Design* | Verilog RTL, VHDL, logic synthesis, static timing analysis, formal equivalence checking \
 *EDA Tools* | Synopsys VCS, Design Compiler, Formality, IC Compiler II, Icarus Verilog, Quartus Prime, LTspice \
 *Embedded Systems* | STM32, ESP32, Cyclone V SoC FPGA, embedded Linux, UART, I2C, SPI, BLE, TCP/IP \
 *Machine Learning and Computer Vision* | PyTorch, scikit-learn, OpenCV, YOLO, FastALPR, OCR \
@@ -76,42 +76,42 @@ Bachelor of Science in Electronics and Telecommunications Engineering, High-Qual
   link("https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory")[*8-Bit SPI Master ASIC*],
   [Jul 2026 – Aug 2026],
 )[
-  - Designed a Verilog SPI Mode 0 master with one teammate. Verified eight transfers at 12.5 MHz in VCS at RTL and after routing. A separate RTL test covered all 65,536 transmit and receive byte pairs at the default divider.
+  - Co-designed a Verilog Mode 0 master with one teammate. All eight 12.5 MHz transfers passed in VCS at RTL and after routing. A separate RTL simulation covered all 65,536 transmit and receive byte pairs at divider 4.
 ]
 
 #entry(
   link("https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design")[*Dual-Port RAM ASIC*],
   [Jul 2026],
 )[
-  - Wrote a self-checking Verilog testbench for a 16-word, 8-bit RAM on a four-person team. All 12 checks passed, including cross-port reads during writes. Formality matched all 160 points after synthesis and routing.
+  - Wrote a self-checking Verilog testbench for a four-person team's 16-word, 8-bit RAM. Verified read-before-write behavior across ports. RTL tests passed 12 directed checks and 4,032 valid address and control combinations.
 ]
 
 #entry(
   link("https://github.com/lhlizdabezt/DoAnDienTuYSinh_STM32_MAX30100_LCD")[*BioHub Sensor Monitor*],
   [Nov 2026 – Dec 2026],
 )[
-  - Built a Python bridge linking an STM32 monitor to an ESP32 Wi-Fi dashboard. Logged five readings to CSV and verified that disconnecting the bridge cleared two stale values while three local readings continued to update.
+  - Built a Python serial bridge between an STM32 and an ESP32 Wi-Fi dashboard. Logged five channels to CSV and verified that a disconnect cleared both stale readings while all three local sensors continued reporting.
 ]
 
 #entry(
   link("https://github.com/lhlizdabezt/DoAnHeThongNhung")[*Cyclone V FPGA and Embedded Linux Controller*],
   [Jan 2026 – Apr 2026],
 )[
-  - Integrated a Linux TCP service with VHDL logic on a five-person team. Routed commands from PC and Android clients through the DE10-Standard's HPS-to-FPGA bridge to drive six seven-segment displays.
+  - Integrated a Python TCP server on embedded Linux with VHDL logic in a five-person team. Mapped PC and Android commands to six display registers through the DE10-Standard's HPS-to-FPGA bridge.
 ]
 
 #entry(
   link("https://github.com/lhlizdabezt/NhapMonAI")[*Vietnamese License Plate Recognition*],
   [Jan 2026 – Apr 2026],
 )[
-  - Co-developed a Python and OpenCV desktop app and a local gate demo on a seven-person team. The YOLO detector reached 99.45% mAP at 0.50 IoU on the validation set. FastALPR read the plate characters.
+  - Co-developed an OpenCV desktop app and a gate demo on a seven-person team. YOLOv9s achieved 99.45% mAP at 0.50 IoU for plate detection on 9,463 validation images. FastALPR handled character recognition.
 ]
 
 #entry(
   link("https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification")[*Automatic Modulation Classification*],
   [Aug 2026],
 )[
-  - Combined a PyTorch convolutional neural network (CNN) with a random forest trained on 18 signal features. On 1,320 held-out synthetic I/Q frames, six-class accuracy rose from 71.82% for the CNN alone to 73.48%.
+  - Combined a PyTorch CNN with a random forest trained on 18 signal features. The ensemble correctly classified 970 of 1,320 held-out synthetic I/Q frames across six classes (73.48%), up from 948 (71.82%) for the CNN.
 ]
 
 == Experience
@@ -122,7 +122,7 @@ Bachelor of Science in Electronics and Telecommunications Engineering, High-Qual
   [Jan 2026 – Apr 2026],
   role: [Engineering Intern, Quality Control and Warranty Service],
 )[
-  - Documented appliance faults and printed circuit board inspection results during a 400-hour internship. Assisted technicians with functional tests and checked app connectivity after repairs.
+  - Recorded appliance faults and printed circuit board (PCB) inspection findings during a 400-hour internship. Assisted technicians with functional checks and tested app connectivity after repairs.
 ]
 
 #entry(
@@ -130,7 +130,7 @@ Bachelor of Science in Electronics and Telecommunications Engineering, High-Qual
   [Dec 2023 – Dec 2025],
   role: [Repair Technician, Part-Time],
 )[
-  - Diagnosed power, display, storage, and overheating issues in phones and computers. Replaced faulty components, installed operating systems, and tested repaired devices before returning them to customers.
+  - Diagnosed power, display, storage, and thermal faults in phones and computers. Replaced defective components, installed operating systems, and verified repairs before returning devices to customers.
 ]
 
 #entry(
@@ -138,5 +138,5 @@ Bachelor of Science in Electronics and Telecommunications Engineering, High-Qual
   [Nov 2023 – Jul 2024],
   role: [Technical Team Member],
 )[
-  - Assembled robotics prototypes and wrote C and Lua tests to isolate wiring, power, and firmware faults.
+  - Assembled robot prototypes and used C and Lua test programs to isolate wiring, power, and firmware faults.
 ]

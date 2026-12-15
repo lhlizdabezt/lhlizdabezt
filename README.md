@@ -4,9 +4,9 @@
 
 ## About
 
-I study Electronics and Telecommunications Engineering at the University of Science, Vietnam National University Ho Chi Minh City. I’m looking for an entry-level role in digital IC design, ASIC verification, embedded systems, machine learning, or computer vision.
+I’m an Electronics and Telecommunications Engineering student at the University of Science, Vietnam National University Ho Chi Minh City. I’m seeking an entry-level role in digital IC design, ASIC verification, embedded systems, machine learning, or computer vision.
 
-In my undergraduate research, I use Verilog testbenches to check how digital circuits behave at clock edges. I also built the Python bridge for [BioHub](https://github.com/lhlizdabezt/DoAnDienTuYSinh_STM32_MAX30100_LCD/tree/v1.3.2/biohub). When the bridge stops, the ESP32 dashboard clears two stale STM32 readings and continues showing three local measurements.
+My undergraduate research focuses on digital IC verification. I write Verilog testbenches to check what happens at a clock edge, for example when two ports access the same memory address. I also built the Python bridge for [BioHub](https://github.com/lhlizdabezt/DoAnDienTuYSinh_STM32_MAX30100_LCD/tree/v1.3.3/biohub). When the bridge stops, the ESP32 dashboard clears two stale STM32 readings and continues showing three local measurements.
 
 ## Featured Repositories
 
@@ -36,15 +36,15 @@ I built the ESP32-CAM subsystem for a three-person team, integrating TensorFlow 
 
 ### [Vietnamese License Plate Recognition](https://github.com/lhlizdabezt/NhapMonAI)
 
-I co-developed a Python desktop app and a local gate demo with one teammate in a group of seven. The app uses OpenCV for images and video. YOLO achieved 99.45% mean average precision at 0.50 IoU for plate detection on the validation set. FastALPR reads the characters separately.
+On a seven-person team, I co-developed an OpenCV desktop app and a local gate demo with one teammate. Our [YOLOv9s detector](https://github.com/lhlizdabezt/NhapMonAI/blob/v1.1.5/scripts/check_detector_results.py) achieved 99.45% mean average precision at 0.50 IoU on 9,463 validation images. That score measures plate detection. FastALPR reads the characters separately.
 
-<a href="https://github.com/lhlizdabezt/NhapMonAI/blob/v1.1.4/assets/alpr-pipeline-motion.gif"><img src="https://raw.githubusercontent.com/lhlizdabezt/NhapMonAI/v1.1.4/assets/alpr-pipeline-motion.gif" width="640" alt="License plate recognition workflow through YOLO detection, optical character recognition, and a LAN gate demonstration with a synthetic plate" /></a>
+<a href="https://github.com/lhlizdabezt/NhapMonAI/blob/v1.1.5/assets/alpr-pipeline-motion.gif"><img src="https://raw.githubusercontent.com/lhlizdabezt/NhapMonAI/v1.1.5/assets/alpr-pipeline-motion.gif" width="640" alt="License plate recognition workflow through YOLO detection, optical character recognition, and a LAN gate demonstration with a synthetic plate" /></a>
 
 ### [Automatic Modulation Classification](https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification)
 
-I combined a PyTorch convolutional neural network with a random forest trained on 18 signal features. I tuned the weights on validation data. On 1,320 held-out synthetic frames, the ensemble improved six-class accuracy by 1.66 percentage points, from 71.82% to 73.48%.
+I combined a PyTorch convolutional neural network with a random forest trained on 18 signal features. On 1,320 held-out synthetic frames, the ensemble classified 970 correctly, compared with 948 for the neural network alone. The [frame-by-frame comparison](https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification/blob/v1.0.2/qa/compare_predictions.py) shows 60 corrections and 38 new errors.
 
-<a href="https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification/blob/v1.0.1/assets/readme/hybrid_confusion_matrix.png"><img src="https://raw.githubusercontent.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification/v1.0.1/assets/readme/hybrid_confusion_matrix.png" width="540" alt="Row-normalized confusion matrix for the hybrid classifier across six modulation classes" /></a>
+<a href="https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification/blob/v1.0.2/assets/readme/hybrid_confusion_matrix.png"><img src="https://raw.githubusercontent.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification/v1.0.2/assets/readme/hybrid_confusion_matrix.png" width="540" alt="Row-normalized confusion matrix for the hybrid classifier across six modulation classes" /></a>
 
 ## Contact
 

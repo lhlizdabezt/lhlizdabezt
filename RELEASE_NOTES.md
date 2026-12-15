@@ -1,7 +1,7 @@
-# Digital IC verification and engineering resume
+# Engineering resume and project results
 
-The [engineering resume](https://github.com/lhlizdabezt/lhlizdabezt/releases/latest/download/Luong_Hai_Long_CV.pdf) and the [project guide](https://github.com/lhlizdabezt/lhlizdabezt/blob/main/docs/PORTFOLIO_GUIDE.md) distinguish the original course simulations from additional RTL tests.
+[Download Luong Hai Long’s resume](https://github.com/lhlizdabezt/lhlizdabezt/releases/latest/download/Luong_Hai_Long_CV.pdf) or [reproduce the project results](https://github.com/lhlizdabezt/lhlizdabezt/blob/main/docs/PORTFOLIO_GUIDE.md).
 
-- The SPI test covers all 65,536 byte pairs at divider 4. The course team also ran eight directed transfers after routing.
-- The RAM test covers 4,032 valid address and enable combinations. The guide explains why 64 simultaneous writes are excluded.
-- The six featured repositories include board photographs, two chip layouts, a license plate recognition demo, and a six-class confusion matrix.
+- The resume distinguishes RTL tests from the original post-route SPI simulation and identifies the validation set for license plate detection.
+- The modulation comparison uses the recorded decisions for 1,320 synthetic frames. The combined model classified 22 additional frames correctly, a gain of 1.67 percentage points.
+- The six featured projects link to the circuit layouts, hardware photos, classifier results, and recognition demo.
