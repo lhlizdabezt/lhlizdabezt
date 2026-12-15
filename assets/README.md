@@ -1,9 +1,10 @@
 # Visual sources
 
-Each figure in the [profile README](../README.md) links to its original project artifact. The two IC layouts and two hardware photos use cropped previews so the relevant details are readable on the profile.
+Each project figure in the [profile README](../README.md) links to its original project artifact. The two IC layouts and two hardware photos use cropped previews so the relevant details are readable on the profile.
 
 | Figure | Source | Reading notes |
 | --- | --- | --- |
+| Header | [SPI testbench](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.2/projects/spi-master-asic/Sim/RTL/spi_master_tb.v) | The first transfer sends A5 and receives 3C in hexadecimal. Read the illuminated bits from left to right, most significant bit first. |
 | SPI master layout | [ETC10123 v1.0.2](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.2/assets/spi-master-layout.png) | Routed layout captured in Synopsys IC Compiler II. The project notes describe the remaining verification checks. |
 | Dual-port RAM layout | [ETC10122 v1.0.4](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/blob/v1.0.4/assets/dual-port-ram-layout.png) | Synopsys IC Compiler II layout of the 16-word by 8-bit course configuration. |
 | Cyclone V hardware demonstration | [DE10-Standard v1.0.10](https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.10/assets/20260420_155346.jpg) | Board photograph showing the FPGA-controlled displays. |

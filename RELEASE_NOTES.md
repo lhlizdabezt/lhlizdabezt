@@ -1,7 +1,7 @@
-# Engineering resume and portfolio
+# Digital IC design, embedded systems, and applied machine learning
 
-The one-page resume covers two Verilog ASIC projects, embedded systems, and machine learning. The BioHub entry distinguishes USB CDC from USB-to-UART. The modulation classifier entry compares the ensemble with its CNN baseline on the same test split.
+The one-page resume includes undergraduate research, the IC laboratory course grade, and an updated BioHub timeline. The portfolio highlights six projects with test results, hardware photos, and model evaluation conditions.
 
-The six projects on the profile link to circuit layouts, hardware photos, a license plate recognition demo, and the modulation classifier confusion matrix.
+The [project guide](https://github.com/lhlizdabezt/lhlizdabezt/blob/main/docs/PORTFOLIO_GUIDE.md) explains how to reproduce the simulations and interpret the results.
 
-Download the attached Luong_Hai_Long_CV.pdf.
+[Download the current resume](https://github.com/lhlizdabezt/lhlizdabezt/releases/latest/download/Luong_Hai_Long_CV.pdf).

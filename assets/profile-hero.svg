@@ -1,25 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
-  <title id="title">Luong Hai Long engineering portfolio</title>
-  <desc id="desc">Digital IC design, embedded electronics, machine learning, and computer vision. Electronics and Telecommunications Engineering at VNUHCM University of Science.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#0f172a"/><stop offset="1" stop-color="#123b50"/>
-    </linearGradient>
-    <style>
-      .name { font: 700 58px Georgia, serif; fill: #f8fafc; }
-      .label { font: 700 17px Arial, Helvetica, sans-serif; fill: #e7c397; letter-spacing: 2px; }
-      .body { font: 400 23px Arial, Helvetica, sans-serif; fill: #dbeafe; }
-      .small { font: 400 19px Arial, Helvetica, sans-serif; fill: #cbd5e1; }
-      .accent { animation: breathe 5s ease-in-out infinite; }
-      @keyframes breathe { 0%,100% { opacity: .65; } 50% { opacity: 1; } }
-      @media (prefers-reduced-motion: reduce) { .accent { animation: none; } }
-    </style>
-  </defs>
-  <rect width="1200" height="280" rx="22" fill="url(#bg)"/>
-  <rect class="accent" x="1108" y="38" width="48" height="48" rx="12" fill="#d7a469"/>
-  <text x="48" y="52" class="label">ENGINEERING PORTFOLIO</text>
-  <text x="48" y="121" class="name">Luong Hai Long</text>
-  <text x="48" y="169" class="body">Digital IC Design and Verification | Embedded Electronics</text>
-  <text x="48" y="204" class="body">Machine Learning | Computer Vision</text>
-  <text x="48" y="248" class="small">Electronics and Telecommunications Engineering | VNUHCM - University of Science</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 196" role="img" aria-labelledby="title desc">
+  <title id="title">Luong Hai Long | Engineering portfolio</title>
+  <desc id="desc">First SPI Mode 0 test vector. The master sends hexadecimal A5 and receives 3C. Bright indicators represent one bits, most significant bit first.</desc>
+  <style>
+    .on { animation: light 4s ease-in-out infinite }
+    @keyframes light { 0%,100% { opacity: 1 } 50% { opacity: .79 } }
+    @media (prefers-reduced-motion: reduce) { .on { animation: none } }
+  </style>
+  <rect width="1080" height="196" rx="12" fill="#102d32"/>
+  <text x="45" y="66" font-family="Arial, sans-serif" font-size="22" font-weight="bold" letter-spacing="4" fill="#89d6c7">ENGINEERING PORTFOLIO</text>
+  <text x="41" y="145" font-family="Georgia, serif" font-size="72" font-weight="bold" fill="#fff7e4">Luong Hai Long</text>
+  <text x="700" y="54" font-family="Consolas, monospace" font-size="21" letter-spacing="2" fill="#b0cfcc">SPI MODE 0</text>
+  <text x="700" y="105" font-family="Consolas, monospace" font-size="23" fill="#f3efdf">TX</text>
+  <rect x="756" y="86" width="19" height="19" rx="3" class="on" fill="#f2bf70"/>
+  <rect x="784" y="86" width="19" height="19" rx="3" fill="#365357"/>
+  <rect x="812" y="86" width="19" height="19" rx="3" class="on" fill="#f2bf70"/>
+  <rect x="840" y="86" width="19" height="19" rx="3" fill="#365357"/>
+  <rect x="877" y="86" width="19" height="19" rx="3" fill="#365357"/>
+  <rect x="905" y="86" width="19" height="19" rx="3" class="on" fill="#f2bf70"/>
+  <rect x="933" y="86" width="19" height="19" rx="3" fill="#365357"/>
+  <rect x="961" y="86" width="19" height="19" rx="3" class="on" fill="#f2bf70"/>
+  <text x="1002" y="105" font-family="Consolas, monospace" font-size="23" fill="#f2bf70">A5</text>
+  <text x="700" y="150" font-family="Consolas, monospace" font-size="23" fill="#f3efdf">RX</text>
+  <rect x="756" y="131" width="19" height="19" rx="3" fill="#365357"/>
+  <rect x="784" y="131" width="19" height="19" rx="3" fill="#365357"/>
+  <rect x="812" y="131" width="19" height="19" rx="3" class="on" fill="#79dbca"/>
+  <rect x="840" y="131" width="19" height="19" rx="3" class="on" fill="#79dbca"/>
+  <rect x="877" y="131" width="19" height="19" rx="3" class="on" fill="#79dbca"/>
+  <rect x="905" y="131" width="19" height="19" rx="3" class="on" fill="#79dbca"/>
+  <rect x="933" y="131" width="19" height="19" rx="3" fill="#365357"/>
+  <rect x="961" y="131" width="19" height="19" rx="3" fill="#365357"/>
+  <text x="1002" y="150" font-family="Consolas, monospace" font-size="23" fill="#79dbca">3C</text>
 </svg>
