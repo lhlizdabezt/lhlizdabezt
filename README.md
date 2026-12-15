@@ -4,45 +4,45 @@
 
 ## About
 
-I study Electronics and Telecommunications Engineering at the University of Science, Vietnam National University Ho Chi Minh City. I’m seeking an entry-level role in digital IC design, ASIC verification, embedded systems, machine learning, or computer vision.
+I study Electronics and Telecommunications Engineering at the University of Science, Vietnam National University Ho Chi Minh City. I’m looking for an entry-level role in digital IC design, ASIC verification, embedded systems, machine learning, or computer vision.
 
-My undergraduate research focuses on digital circuits. In the lab, I write Verilog testbenches and check designs after synthesis and routing. I also built the Python bridge for [BioHub](https://github.com/lhlizdabezt/DoAnDienTuYSinh_STM32_MAX30100_LCD/tree/v1.3.2/biohub), which logs five STM32 and ESP32 sensor readings and clears stale data when a connection drops.
+In my undergraduate research, I use Verilog testbenches to check how digital circuits behave at clock edges. I also built the Python bridge for [BioHub](https://github.com/lhlizdabezt/DoAnDienTuYSinh_STM32_MAX30100_LCD/tree/v1.3.2/biohub). When the bridge stops, the ESP32 dashboard clears two stale STM32 readings and continues showing three local measurements.
 
 ## Featured Repositories
 
 ### [8-Bit SPI Master ASIC Design](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory)
 
-My teammate and I designed a Verilog SPI Mode 0 master. All eight full-duplex transfers passed at 12.5 MHz in RTL and post-route simulations. The first test sent 0xA5 and received 0x3C, the two bytes shown in the banner.
+My teammate and I designed a Verilog Mode 0 master. All eight directed transfers passed at 12.5 MHz in Synopsys VCS at RTL and after routing. A [separate RTL simulation](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.3/projects/spi-master-asic/Sim/RTL/spi_byte_sweep.sv) covered all 65,536 transmit and receive byte pairs at the default divider.
 
-<a href="https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.2/assets/spi-master-layout.png"><img src="assets/spi-master-layout-crop.png" width="360" alt="Synopsys IC Compiler II routed layout for the SPI master course design" /></a>
+<a href="https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.3/assets/spi-master-layout.png"><img src="assets/spi-master-layout-crop.png" width="360" alt="Synopsys IC Compiler II routed layout for the SPI master course design" /></a>
 
 ### [Synchronous Dual-Port RAM ASIC Design](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design)
 
-I wrote a self-checking Verilog testbench for our four-person team’s 16-word, 8-bit memory. All 12 checks passed, including reads during writes. Formality matched all 160 compare points after synthesis and again after routing. The layout still had 84 design rule violations.
+I wrote the self-checking Verilog testbench for our four-person team’s 16-word RAM. When one port writes a word, the other reads its previous value on the same clock edge. All 12 directed checks and [4,032 valid address and control combinations](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/blob/v1.0.6/projects/dual-port-ram/tb/ram_sweep.sv) passed. The routed layout still had 84 design rule violations.
 
-<a href="https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/blob/v1.0.4/assets/dual-port-ram-layout.png"><img src="assets/dual-port-ram-layout-crop.png" width="360" alt="Synopsys IC Compiler II layout for the 16-word dual-port RAM course design" /></a>
+<a href="https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/blob/v1.0.6/assets/dual-port-ram-layout.png"><img src="assets/dual-port-ram-layout-crop.png" width="360" alt="Synopsys IC Compiler II layout for the 16-word dual-port RAM course design" /></a>
 
 ### [Cyclone V SoC Ethernet Controller](https://github.com/lhlizdabezt/DoAnHeThongNhung)
 
-Our five-person team built a display controller on the DE10-Standard. A Linux service receives TCP messages from PC and Android clients and writes six character codes to FPGA registers. The VHDL design drives the displays shown below.
+Our five-person team built a display controller on the DE10-Standard. A Python service on embedded Linux converts TCP messages from a PC or Android device into segment patterns. It writes six registers through the HPS-to-FPGA bridge, and VHDL logic drives the displays.
 
-<a href="https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.10/assets/20260420_155346.jpg"><img src="assets/cyclone-v-board-preview.jpg" width="480" alt="DE10-Standard board showing the FPGA-driven seven-segment output" /></a>
+<a href="https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.12/assets/20260420_155346.jpg"><img src="assets/cyclone-v-board-preview.jpg" width="480" alt="DE10-Standard board showing the FPGA-driven seven-segment output" /></a>
 
 ### [AgriEye ESP32-CAM Prototype](https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation)
 
-I built the camera subsystem for a three-person team using TensorFlow Lite Micro, local video streaming, and microSD logging. A 38-class INT8 candidate reached only 16.41% accuracy on held-out field images, so we kept the existing model in the firmware.
+I built the ESP32-CAM subsystem for a three-person team, integrating TensorFlow Lite Micro, local video streaming, and microSD logging. The 38-class INT8 candidate scored 16.41% on held-out field images. We kept the existing firmware model.
 
 <a href="https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/blob/v1.0.3/project/agrieye/report/assets/camera_bench_20260820_102423.jpg"><img src="assets/agrieye-camera-bench-preview.jpg" width="480" alt="ESP32-CAM bench test with the camera aimed at a tomato image" /></a>
 
 ### [Vietnamese License Plate Recognition](https://github.com/lhlizdabezt/NhapMonAI)
 
-I co-developed a Python and OpenCV app and a local gate demo on a seven-person team. The YOLO detector achieved 99.45% mean average precision at 0.50 IoU on the validation set. FastALPR reads the characters in a separate step.
+I co-developed a Python desktop app and a local gate demo with one teammate in a group of seven. The app uses OpenCV for images and video. YOLO achieved 99.45% mean average precision at 0.50 IoU for plate detection on the validation set. FastALPR reads the characters separately.
 
 <a href="https://github.com/lhlizdabezt/NhapMonAI/blob/v1.1.4/assets/alpr-pipeline-motion.gif"><img src="https://raw.githubusercontent.com/lhlizdabezt/NhapMonAI/v1.1.4/assets/alpr-pipeline-motion.gif" width="640" alt="License plate recognition workflow through YOLO detection, optical character recognition, and a LAN gate demonstration with a synthetic plate" /></a>
 
 ### [Automatic Modulation Classification](https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification)
 
-I combined a PyTorch convolutional neural network with a random forest trained on 18 signal features. After tuning the weights on validation data, I measured 73.48% accuracy on 1,320 held-out synthetic frames, up from 71.82% for the neural network alone.
+I combined a PyTorch convolutional neural network with a random forest trained on 18 signal features. I tuned the weights on validation data. On 1,320 held-out synthetic frames, the ensemble improved six-class accuracy by 1.66 percentage points, from 71.82% to 73.48%.
 
 <a href="https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification/blob/v1.0.1/assets/readme/hybrid_confusion_matrix.png"><img src="https://raw.githubusercontent.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification/v1.0.1/assets/readme/hybrid_confusion_matrix.png" width="540" alt="Row-normalized confusion matrix for the hybrid classifier across six modulation classes" /></a>
 

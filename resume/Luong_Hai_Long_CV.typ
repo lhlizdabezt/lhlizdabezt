@@ -8,7 +8,7 @@
 #show link: underline
 #show heading: set text(font: "Linux Biolinum")
 #show heading.where(level: 1): set text(size: 22pt)
-#show heading.where(level: 1): set block(below: 6pt)
+#show heading.where(level: 1): set block(below: 8pt)
 #show heading.where(level: 2): set text(size: 13pt)
 #show heading.where(level: 2): set block(above: 7pt, below: 2pt)
 
@@ -46,7 +46,7 @@
 == Professional Summary
 #chiline()
 
-Electronics student with experience in Verilog RTL verification and STM32 firmware. Seeking entry-level roles in digital IC design, semiconductor verification, embedded systems, machine learning, or computer vision.
+Electronics student with experience in Verilog RTL, STM32 firmware, and PyTorch. Seeking entry-level roles in semiconductor design, ASIC verification, embedded systems, machine learning, or computer vision.
 
 == Education
 #chiline()
@@ -64,7 +64,7 @@ Bachelor of Science in Electronics and Telecommunications Engineering, High-Qual
 #chiline()
 
 *Digital IC Design* | Verilog RTL, VHDL, logic synthesis, formal equivalence checking, static timing analysis \
-*EDA Tools* | Synopsys VCS, Design Compiler, Formality, IC Compiler II, Intel Quartus Prime, LTspice \
+*EDA Tools* | Synopsys VCS, Design Compiler, Formality, IC Compiler II, Icarus Verilog, Quartus Prime, LTspice \
 *Embedded Systems* | STM32, ESP32, Cyclone V SoC FPGA, embedded Linux, UART, I2C, SPI, BLE, TCP/IP \
 *Machine Learning and Computer Vision* | PyTorch, scikit-learn, OpenCV, YOLO, FastALPR, OCR \
 *Programming and Tools* | C, C++, Python, MATLAB, Git, Jupyter Notebook, Kaggle
@@ -76,42 +76,42 @@ Bachelor of Science in Electronics and Telecommunications Engineering, High-Qual
   link("https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory")[*8-Bit SPI Master ASIC*],
   [Jul 2026 – Aug 2026],
 )[
-  - Designed a Verilog SPI Mode 0 master with one teammate. Verified eight full-duplex transfers at 12.5 MHz in Synopsys VCS, first at RTL and then after routing with SDF timing annotation.
+  - Designed a Verilog SPI Mode 0 master with one teammate. Verified eight transfers at 12.5 MHz in VCS at RTL and after routing. A separate RTL test covered all 65,536 transmit and receive byte pairs at the default divider.
 ]
 
 #entry(
   link("https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design")[*Dual-Port RAM ASIC*],
   [Jul 2026],
 )[
-  - Wrote a self-checking Verilog testbench for a 16-word, 8-bit RAM on a four-person team. All 12 RTL checks passed, including cross-port reads during writes. Formality matched all 160 points after synthesis and routing.
+  - Wrote a self-checking Verilog testbench for a 16-word, 8-bit RAM on a four-person team. All 12 checks passed, including cross-port reads during writes. Formality matched all 160 points after synthesis and routing.
 ]
 
 #entry(
   link("https://github.com/lhlizdabezt/DoAnDienTuYSinh_STM32_MAX30100_LCD")[*BioHub Sensor Monitor*],
   [Nov 2026 – Dec 2026],
 )[
-  - Built a Python bridge from an STM32 monitor to an ESP32 Wi-Fi dashboard and logged five channels to CSV. Verified that a disconnect cleared two stale readings while three local sensors continued to report.
+  - Built a Python bridge linking an STM32 monitor to an ESP32 Wi-Fi dashboard. Logged five readings to CSV and verified that disconnecting the bridge cleared two stale values while three local readings continued to update.
 ]
 
 #entry(
   link("https://github.com/lhlizdabezt/DoAnHeThongNhung")[*Cyclone V FPGA and Embedded Linux Controller*],
   [Jan 2026 – Apr 2026],
 )[
-  - Integrated a Linux TCP service with VHDL logic on a five-person team. Mapped PC and Android commands to six seven-segment displays through the DE10-Standard board's HPS-to-FPGA bridge.
+  - Integrated a Linux TCP service with VHDL logic on a five-person team. Routed commands from PC and Android clients through the DE10-Standard's HPS-to-FPGA bridge to drive six seven-segment displays.
 ]
 
 #entry(
   link("https://github.com/lhlizdabezt/NhapMonAI")[*Vietnamese License Plate Recognition*],
   [Jan 2026 – Apr 2026],
 )[
-  - Co-developed a Python and OpenCV app on a seven-person team. The YOLO plate detector achieved 99.45% mAP at 0.50 IoU on the validation set. FastALPR handled optical character recognition.
+  - Co-developed a Python and OpenCV desktop app and a local gate demo on a seven-person team. The YOLO detector reached 99.45% mAP at 0.50 IoU on the validation set. FastALPR read the plate characters.
 ]
 
 #entry(
   link("https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification")[*Automatic Modulation Classification*],
   [Aug 2026],
 )[
-  - Combined a PyTorch convolutional neural network (CNN) with a random forest using 18 signal features. On 1,320 held-out synthetic I/Q frames, six-class accuracy rose from 71.82% for the CNN alone to 73.48%.
+  - Combined a PyTorch convolutional neural network (CNN) with a random forest trained on 18 signal features. On 1,320 held-out synthetic I/Q frames, six-class accuracy rose from 71.82% for the CNN alone to 73.48%.
 ]
 
 == Experience
@@ -122,7 +122,7 @@ Bachelor of Science in Electronics and Telecommunications Engineering, High-Qual
   [Jan 2026 – Apr 2026],
   role: [Engineering Intern, Quality Control and Warranty Service],
 )[
-  - Logged power and control board faults during a 400-hour internship. Assisted technicians with post-repair functional tests and verified app connectivity on serviced appliances under supervision.
+  - Documented appliance faults and printed circuit board inspection results during a 400-hour internship. Assisted technicians with functional tests and checked app connectivity after repairs.
 ]
 
 #entry(
@@ -130,7 +130,7 @@ Bachelor of Science in Electronics and Telecommunications Engineering, High-Qual
   [Dec 2023 – Dec 2025],
   role: [Repair Technician, Part-Time],
 )[
-  - Diagnosed power, display, storage, and thermal faults in phones and computers. Replaced components, installed operating systems, and ran functional tests before returning devices to customers.
+  - Diagnosed power, display, storage, and overheating issues in phones and computers. Replaced faulty components, installed operating systems, and tested repaired devices before returning them to customers.
 ]
 
 #entry(
@@ -138,5 +138,5 @@ Bachelor of Science in Electronics and Telecommunications Engineering, High-Qual
   [Nov 2023 – Jul 2024],
   role: [Technical Team Member],
 )[
-  - Assembled prototype boards and wrote C and Lua tests to isolate wiring, power, and firmware faults.
+  - Assembled robotics prototypes and wrote C and Lua tests to isolate wiring, power, and firmware faults.
 ]
