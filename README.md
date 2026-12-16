@@ -4,27 +4,27 @@
 
 ## About
 
-I study Electronics and Telecommunications Engineering at the University of Science, Vietnam National University Ho Chi Minh City. I’m seeking an entry-level role in digital IC design, ASIC verification, embedded systems, machine learning, or computer vision.
+I study Electronics and Telecommunications Engineering at the University of Science, Vietnam National University Ho Chi Minh City. I’m looking for an entry-level position in digital IC design, ASIC verification, embedded systems, machine learning, or computer vision.
 
-In the Department of Electronics, I write Verilog testbenches for digital circuits. One test checks which value a RAM port reads when the other port writes to the same address on the same clock edge. For [BioHub](https://github.com/lhlizdabezt/DoAnDienTuYSinh_STM32_MAX30100_LCD/tree/v1.3.3/biohub), I wrote a Python bridge between an STM32 and an ESP32 and tested how the dashboard handles a lost connection.
+My undergraduate research in the Department of Electronics focuses on digital IC design and verification. I also work with microcontrollers. For [BioHub](https://github.com/lhlizdabezt/DoAnDienTuYSinh_STM32_MAX30100_LCD/blob/v1.3.3/biohub/docs/bench-verification.md), I tested what happens when the serial link drops. The dashboard cleared both STM32 readings while the ESP32 kept reporting temperature, humidity, and light levels.
 
 ## Featured Repositories
 
 ### [8-Bit SPI Master ASIC Design](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory)
 
-My teammate and I designed a Verilog Mode 0 master. All eight directed transfers passed at 12.5 MHz in Synopsys VCS at RTL and after routing. A [separate RTL simulation](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.5/projects/spi-master-asic/Sim/RTL/spi_byte_sweep.sv) covered all 65,536 transmit and receive byte pairs at divider 4. The [timing diagram](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.5/assets/spi-control.svg) shows what happens when a second request or a reset arrives during a transfer.
+My teammate and I designed a full-duplex SPI Mode 0 master in Verilog. Eight transfers passed at 12.5 MHz in Synopsys VCS at RTL and after routing. A [separate RTL test](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.5/projects/spi-master-asic/Sim/RTL/spi_byte_sweep.sv) covered all 65,536 byte pairs at divider 4. Further RTL tests covered [64 requests during active transfers and 64 reset positions](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.5/docs/spi-control.pdf).
 
 <a href="https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.5/assets/spi-master-layout.png"><img src="assets/spi-master-layout-crop.png" width="360" alt="Synopsys IC Compiler II routed layout for the SPI master course design" /></a>
 
 ### [Synchronous Dual-Port RAM ASIC Design](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design)
 
-I wrote the self-checking Verilog testbench for our four-person team’s 16-word RAM. When one port writes a word, the other reads its previous value on the same clock edge. All 12 directed checks and [4,032 valid address and control combinations](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/blob/v1.0.6/projects/dual-port-ram/tb/ram_sweep.sv) passed. The routed layout still had 84 design rule violations.
+I wrote the self-checking Verilog testbench for our four-person team’s 16 × 8-bit RAM. When one port writes and the other reads the same address, the reader sees the previous value. The RTL passed 12 directed checks and [4,032 address and control cases](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/blob/v1.0.6/projects/dual-port-ram/tb/ram_sweep.sv). The routed layout had 84 unresolved design rule violations.
 
 <a href="https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/blob/v1.0.6/assets/dual-port-ram-layout.png"><img src="assets/dual-port-ram-layout-crop.png" width="360" alt="Synopsys IC Compiler II layout for the 16-word dual-port RAM course design" /></a>
 
 ### [Cyclone V SoC FPGA Display Controller](https://github.com/lhlizdabezt/DoAnHeThongNhung)
 
-Our five-person team built a display controller on the DE10-Standard. A Python service on embedded Linux converts TCP messages from a PC or Android device into segment patterns. It writes six registers through the HPS-to-FPGA bridge, and VHDL logic drives the displays.
+On a five-person team, I integrated a Python TCP server on embedded Linux with VHDL logic. A PC or Android client sends six characters to a DE10-Standard board. The server [converts each character to a segment pattern](https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.12/PROTOCOL.md) and writes the six registers through the HPS-to-FPGA bridge.
 
 <a href="https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.12/assets/20260420_155346.jpg"><img src="assets/cyclone-v-board-preview.jpg" width="480" alt="DE10-Standard board showing the FPGA-driven seven-segment output" /></a>
 
@@ -36,7 +36,7 @@ I built the ESP32-CAM subsystem for a three-person team, integrating TensorFlow 
 
 ### [Vietnamese License Plate Recognition](https://github.com/lhlizdabezt/NhapMonAI)
 
-On a seven-person team, I co-developed an OpenCV desktop app and a local gate demo with one teammate. Our [YOLOv9s detector](https://github.com/lhlizdabezt/NhapMonAI/blob/v1.1.5/scripts/check_detector_results.py) achieved 99.45% mean average precision at 0.50 IoU on 9,463 validation images. That score measures plate detection. FastALPR reads the characters separately.
+A teammate and I built the Python and OpenCV desktop app and a local gate demo for our seven-person project. Our [YOLOv9s detector](https://github.com/lhlizdabezt/NhapMonAI/blob/v1.1.5/scripts/check_detector_results.py) achieved 99.45% mean average precision at 0.50 IoU on 9,463 validation images. This measures plate detection only. FastALPR handled character recognition.
 
 <a href="https://github.com/lhlizdabezt/NhapMonAI/blob/v1.1.5/assets/alpr-pipeline-motion.gif"><img src="https://raw.githubusercontent.com/lhlizdabezt/NhapMonAI/v1.1.5/assets/alpr-pipeline-motion.gif" width="640" alt="License plate recognition workflow through YOLO detection, optical character recognition, and a LAN gate demonstration with a synthetic plate" /></a>
 

@@ -2,6 +2,12 @@
 
 The [six featured projects](../README.md#featured-repositories) cover digital IC design, FPGA integration, embedded electronics, computer vision, and machine learning. Each image opens a project artifact. The [figure notes](../assets/README.md) identify the original files.
 
+## Choose a starting point
+
+- **Semiconductor design and verification.** Run the SPI and memory testbenches below. The reports distinguish functional simulation from the checks needed before physical sign-off.
+- **Embedded electronics.** Trace a [six-character command](https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.12/PROTOCOL.md) through the FPGA registers or follow the [BioHub disconnect test](https://github.com/lhlizdabezt/DoAnDienTuYSinh_STM32_MAX30100_LCD/blob/v1.3.3/biohub/docs/bench-verification.md) on the sensor boards.
+- **Machine learning and computer vision.** [Check the stored predictions](#check-the-machine-learning-results-without-retraining) or review how the [AgriEye team evaluated an INT8 model](https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/blob/v1.0.4/project/agrieye/model-audit/MODEL_CARD.md) on field images.
+
 ## Reproduce the digital design checks
 
 Install Git and Icarus Verilog. Run these commands in a new directory with Bash, Git Bash, or WSL. The commands below reproduce the directed tests from the course and the additional SystemVerilog simulations from the linked releases.
@@ -48,10 +54,10 @@ The open-source simulations check RTL behavior. The [SPI implementation notes](h
 ### Check the machine learning results without retraining
 
 1. Download [the modulation comparison](https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification/releases/download/v1.0.2/DEEPDSP-replay-v1.0.2.zip) and [the plate detector results](https://github.com/lhlizdabezt/NhapMonAI/releases/download/v1.1.5/YOLOv9s-validation-v1.1.5.zip). Extract each ZIP to a separate directory.
-2. With Python 3.10 or later, run `python qa/compare_predictions.py` from the modulation directory. Both classifiers were correct on 910 frames and both missed 312. The remaining 98 explain the difference in accuracy.
+2. With Python 3.10 or later, run `python qa/compare_predictions.py` from the modulation directory. Both classifiers were correct on 910 frames and both missed 312. Of the remaining 98, the ensemble alone got 60 right and the CNN alone got 38 right. The gain is 100 × (60 − 38) / 1,320 = 1.67 percentage points, rounded to two decimal places.
 3. Run `python scripts/check_detector_results.py` from the plate detector directory. Compare the final training epoch with the separate validation of the saved checkpoint. The values differ slightly, but both round to 99.45% mAP at 0.50 IoU.
 
-These scripts check saved results. Neither runs inference on new samples.
+These scripts check saved results. Neither runs inference on new samples. The modulation comparison requires the same frame identifiers and labels for both runs. The plate detector check reads the saved validation summary and cannot establish character recognition accuracy.
 
 ## Rebuild the resume
 
