@@ -1,7 +1,7 @@
-# Engineering resume and project results
+# Engineering resume and verification examples
 
-[Download Luong Hai Long’s resume](https://github.com/lhlizdabezt/lhlizdabezt/releases/latest/download/Luong_Hai_Long_CV.pdf) or [reproduce the project results](https://github.com/lhlizdabezt/lhlizdabezt/blob/main/docs/PORTFOLIO_GUIDE.md).
+[Download the one-page resume](https://github.com/lhlizdabezt/lhlizdabezt/releases/latest/download/Luong_Hai_Long_CV.pdf) or [run the project checks](https://github.com/lhlizdabezt/lhlizdabezt/blob/main/docs/PORTFOLIO_GUIDE.md).
 
-- The resume distinguishes RTL tests from the original post-route SPI simulation and identifies the validation set for license plate detection.
-- The modulation comparison uses the recorded decisions for 1,320 synthetic frames. The combined model classified 22 additional frames correctly, a gain of 1.67 percentage points.
-- The six featured projects link to the circuit layouts, hardware photos, classifier results, and recognition demo.
+- The resume identifies team contributions, the separate RTL and post-route tests, and the measured difference between two classifiers on the same synthetic frames.
+- The SPI guide includes tests for requests during a transfer and recovery after an asynchronous reset.
+- The AgriEye results explain why the team kept its original firmware model after testing a candidate on 1,932 field images.

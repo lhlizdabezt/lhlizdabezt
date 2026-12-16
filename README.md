@@ -4,17 +4,17 @@
 
 ## About
 
-I’m an Electronics and Telecommunications Engineering student at the University of Science, Vietnam National University Ho Chi Minh City. I’m seeking an entry-level role in digital IC design, ASIC verification, embedded systems, machine learning, or computer vision.
+I study Electronics and Telecommunications Engineering at the University of Science, Vietnam National University Ho Chi Minh City. I’m seeking an entry-level role in digital IC design, ASIC verification, embedded systems, machine learning, or computer vision.
 
-My undergraduate research focuses on digital IC verification. I write Verilog testbenches to check what happens at a clock edge, for example when two ports access the same memory address. I also built the Python bridge for [BioHub](https://github.com/lhlizdabezt/DoAnDienTuYSinh_STM32_MAX30100_LCD/tree/v1.3.3/biohub). When the bridge stops, the ESP32 dashboard clears two stale STM32 readings and continues showing three local measurements.
+In the Department of Electronics, I write Verilog testbenches for digital circuits. One test checks which value a RAM port reads when the other port writes to the same address on the same clock edge. For [BioHub](https://github.com/lhlizdabezt/DoAnDienTuYSinh_STM32_MAX30100_LCD/tree/v1.3.3/biohub), I wrote a Python bridge between an STM32 and an ESP32 and tested how the dashboard handles a lost connection.
 
 ## Featured Repositories
 
 ### [8-Bit SPI Master ASIC Design](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory)
 
-My teammate and I designed a Verilog Mode 0 master. All eight directed transfers passed at 12.5 MHz in Synopsys VCS at RTL and after routing. A [separate RTL simulation](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.3/projects/spi-master-asic/Sim/RTL/spi_byte_sweep.sv) covered all 65,536 transmit and receive byte pairs at the default divider.
+My teammate and I designed a Verilog Mode 0 master. All eight directed transfers passed at 12.5 MHz in Synopsys VCS at RTL and after routing. A [separate RTL simulation](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.5/projects/spi-master-asic/Sim/RTL/spi_byte_sweep.sv) covered all 65,536 transmit and receive byte pairs at divider 4. The [timing diagram](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.5/assets/spi-control.svg) shows what happens when a second request or a reset arrives during a transfer.
 
-<a href="https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.3/assets/spi-master-layout.png"><img src="assets/spi-master-layout-crop.png" width="360" alt="Synopsys IC Compiler II routed layout for the SPI master course design" /></a>
+<a href="https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.5/assets/spi-master-layout.png"><img src="assets/spi-master-layout-crop.png" width="360" alt="Synopsys IC Compiler II routed layout for the SPI master course design" /></a>
 
 ### [Synchronous Dual-Port RAM ASIC Design](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design)
 
@@ -22,7 +22,7 @@ I wrote the self-checking Verilog testbench for our four-person team’s 16-word
 
 <a href="https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/blob/v1.0.6/assets/dual-port-ram-layout.png"><img src="assets/dual-port-ram-layout-crop.png" width="360" alt="Synopsys IC Compiler II layout for the 16-word dual-port RAM course design" /></a>
 
-### [Cyclone V SoC Ethernet Controller](https://github.com/lhlizdabezt/DoAnHeThongNhung)
+### [Cyclone V SoC FPGA Display Controller](https://github.com/lhlizdabezt/DoAnHeThongNhung)
 
 Our five-person team built a display controller on the DE10-Standard. A Python service on embedded Linux converts TCP messages from a PC or Android device into segment patterns. It writes six registers through the HPS-to-FPGA bridge, and VHDL logic drives the displays.
 
@@ -30,9 +30,9 @@ Our five-person team built a display controller on the DE10-Standard. A Python s
 
 ### [AgriEye ESP32-CAM Prototype](https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation)
 
-I built the ESP32-CAM subsystem for a three-person team, integrating TensorFlow Lite Micro, local video streaming, and microSD logging. The 38-class INT8 candidate scored 16.41% on held-out field images. We kept the existing firmware model.
+I built the ESP32-CAM subsystem for a three-person team, integrating TensorFlow Lite Micro, local video streaming, and microSD logging. A [38-class INT8 candidate](https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/blob/v1.0.4/project/agrieye/model-audit/MODEL_CARD.md) classified only 317 of 1,932 held-out field images correctly (16.41%). We kept the original model in the firmware.
 
-<a href="https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/blob/v1.0.3/project/agrieye/report/assets/camera_bench_20260820_102423.jpg"><img src="assets/agrieye-camera-bench-preview.jpg" width="480" alt="ESP32-CAM bench test with the camera aimed at a tomato image" /></a>
+<a href="https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/blob/v1.0.4/project/agrieye/report/assets/camera_bench_20260820_102423.jpg"><img src="assets/agrieye-camera-bench-preview.jpg" width="480" alt="ESP32-CAM bench test with the camera aimed at a tomato image" /></a>
 
 ### [Vietnamese License Plate Recognition](https://github.com/lhlizdabezt/NhapMonAI)
 
@@ -42,7 +42,7 @@ On a seven-person team, I co-developed an OpenCV desktop app and a local gate de
 
 ### [Automatic Modulation Classification](https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification)
 
-I combined a PyTorch convolutional neural network with a random forest trained on 18 signal features. On 1,320 held-out synthetic frames, the ensemble classified 970 correctly, compared with 948 for the neural network alone. The [frame-by-frame comparison](https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification/blob/v1.0.2/qa/compare_predictions.py) shows 60 corrections and 38 new errors.
+I combined a PyTorch convolutional neural network with a random forest trained on 18 signal features. On 1,320 held-out synthetic frames, the ensemble classified 970 correctly, compared with 948 for the neural network alone. The [frame-by-frame comparison](https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification/blob/v1.0.2/qa/compare_predictions.py) shows 60 corrections and 38 new errors, a net gain of 1.67 percentage points.
 
 <a href="https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification/blob/v1.0.2/assets/readme/hybrid_confusion_matrix.png"><img src="https://raw.githubusercontent.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification/v1.0.2/assets/readme/hybrid_confusion_matrix.png" width="540" alt="Row-normalized confusion matrix for the hybrid classifier across six modulation classes" /></a>
 

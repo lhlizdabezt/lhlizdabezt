@@ -7,7 +7,7 @@ The [six featured projects](../README.md#featured-repositories) cover digital IC
 Install Git and Icarus Verilog. Run these commands in a new directory with Bash, Git Bash, or WSL. The commands below reproduce the directed tests from the course and the additional SystemVerilog simulations from the linked releases.
 
 ```bash
-git clone --depth 1 --branch v1.0.3 https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory.git spi
+git clone --depth 1 --branch v1.0.5 https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory.git spi
 git clone --depth 1 --branch v1.0.6 https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design.git ram
 (
   cd spi/projects/spi-master-asic || exit 1
@@ -16,6 +16,9 @@ git clone --depth 1 --branch v1.0.6 https://github.com/lhlizdabezt/ETC10122-Elec
   vvp spi_test
   iverilog -g2012 -Wall -s spi_byte_sweep -o spi_pairs RTL/spi_master.v Sim/RTL/spi_byte_sweep.sv
   vvp spi_pairs
+  mkdir -p build
+  iverilog -g2012 -Wall -s spi_control_sweep -o build/spi_control_sweep RTL/spi_master.v Sim/RTL/spi_control_sweep.sv
+  vvp build/spi_control_sweep
 )
 (
   cd ram/projects/dual-port-ram || exit 1
@@ -28,16 +31,17 @@ git clone --depth 1 --branch v1.0.6 https://github.com/lhlizdabezt/ETC10122-Elec
 ```
 
 - **SPI master.** Expect eight passed transactions and zero failed checks. In the first transfer, the master sends `0xA5` and receives `0x3C`. The banner shows these bytes most significant bit first. The second test pairs each of the 256 transmit bytes with each of the 256 receive bytes at divider 4. Expect 65,536 passes, plus 256 complementary pairs each at dividers 1 and 3.
+- **SPI control.** At divider 4, issue a second request at each of 64 clock positions. Expect no extra transfer. In 64 separate trials, assert reset between clock edges, then start a fresh transfer. Each recovery transfer should succeed. The [timing note](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.5/docs/spi-control.pdf) explains the traces.
 - **Dual-port RAM.** Expect 12 passed checks. When one port reads an address as the other writes it, the reader sees the old value on that clock edge. The second test combines 256 address pairs with 16 enable settings each. It skips 64 simultaneous writes to the same address, leaving 4,032 valid cases. The data sequence is fixed, so this tests address and control combinations without exhausting every memory state.
 
-The open-source simulations check RTL behavior. The [SPI implementation notes](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.3/docs/REPRODUCIBILITY.md) and [RAM flow guide](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/blob/v1.0.6/docs/REPRODUCIBILITY.md) describe the separate Synopsys runs and campus library requirements. The RAM layout has unresolved design rule violations.
+The open-source simulations check RTL behavior. The [SPI implementation notes](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.5/docs/REPRODUCIBILITY.md) and [RAM flow guide](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/blob/v1.0.6/docs/REPRODUCIBILITY.md) describe the separate Synopsys runs and campus library requirements. The RAM layout has unresolved design rule violations.
 
 ## Review the hardware and model results
 
 | Project | What to inspect | How to interpret it |
 | --- | --- | --- |
 | [Cyclone V](https://github.com/lhlizdabezt/DoAnHeThongNhung) | Follow the [worked example](https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.12/PROTOCOL.md) from `abc123` to six register writes. | The board demonstrates six displays on a local network. |
-| [AgriEye](https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation) | Compare the firmware model with the field evaluation of the 38-class INT8 candidate. | The candidate scored 16.41% on held-out field images. The team kept the previous model. |
+| [AgriEye](https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation) | Compare the firmware model with the field evaluation of the 38-class INT8 candidate. | The [candidate](https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/blob/v1.0.4/project/agrieye/model-audit/MODEL_CARD.md) correctly classified 317 of 1,932 held-out images from PlantSeg, PlantWild, and PlantDoc (16.41%). The team kept the previous model. |
 | [License plate recognition](https://github.com/lhlizdabezt/NhapMonAI) | Check the detector on 9,463 validation images with 13,712 annotated plates. | The 99.45% mAP at 0.50 IoU measures plate localization. Character recognition needs its own evaluation. |
 | [Modulation classification](https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification) | Inspect the executed notebook and the six-class confusion matrix. | The ensemble gained 1.67 percentage points over the CNN on the same 1,320 held-out synthetic frames. Calculate the gain from 22 additional correct predictions before rounding. |
 
