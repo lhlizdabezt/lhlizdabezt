@@ -5,7 +5,7 @@ The [six featured projects](../README.md#featured-repositories) cover digital IC
 ## Choose a starting point
 
 - **Semiconductor design and verification.** Run the SPI and memory testbenches below. The reports distinguish functional simulation from the checks needed before physical sign-off.
-- **Embedded electronics.** Trace a [six-character command](https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.12/PROTOCOL.md) through the FPGA registers or follow the [BioHub disconnect test](https://github.com/lhlizdabezt/DoAnDienTuYSinh_STM32_MAX30100_LCD/blob/v1.3.3/biohub/docs/bench-verification.md) on the sensor boards.
+- **Embedded electronics.** Trace a [six-character command](https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.13/PROTOCOL.md) through the FPGA registers or follow the [BioHub disconnect test](https://github.com/lhlizdabezt/DoAnDienTuYSinh_STM32_MAX30100_LCD/blob/v1.3.3/biohub/docs/bench-verification.md) on the sensor boards.
 - **Machine learning and computer vision.** [Check the stored predictions](#check-the-machine-learning-results-without-retraining) or review how the [AgriEye team evaluated an INT8 model](https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/blob/v1.0.4/project/agrieye/model-audit/MODEL_CARD.md) on field images.
 
 ## Reproduce the digital design checks
@@ -14,7 +14,7 @@ Install Git and Icarus Verilog. Run these commands in a new directory with Bash,
 
 ```bash
 git clone --depth 1 --branch v1.0.5 https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory.git spi
-git clone --depth 1 --branch v1.0.6 https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design.git ram
+git clone --depth 1 --branch v1.0.7 https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design.git ram
 (
   cd spi/projects/spi-master-asic || exit 1
   set -e
@@ -40,13 +40,25 @@ git clone --depth 1 --branch v1.0.6 https://github.com/lhlizdabezt/ETC10122-Elec
 - **SPI control.** At divider 4, issue a second request at each of 64 clock positions. Expect no extra transfer. In 64 separate trials, assert reset between clock edges, then start a fresh transfer. Each recovery transfer should succeed. The [timing note](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.5/docs/spi-control.pdf) explains the traces.
 - **Dual-port RAM.** Expect 12 passed checks. When one port reads an address as the other writes it, the reader sees the old value on that clock edge. The second test combines 256 address pairs with 16 enable settings each. It skips 64 simultaneous writes to the same address, leaving 4,032 valid cases. The data sequence is fixed, so this tests address and control combinations without exhausting every memory state.
 
-The open-source simulations check RTL behavior. The [SPI implementation notes](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.5/docs/REPRODUCIBILITY.md) and [RAM flow guide](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/blob/v1.0.6/docs/REPRODUCIBILITY.md) describe the separate Synopsys runs and campus library requirements. The RAM layout has unresolved design rule violations.
+The open-source simulations check RTL behavior. The [SPI implementation notes](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.5/docs/REPRODUCIBILITY.md) and [RAM flow guide](https://github.com/lhlizdabezt/ETC10122-Electronic-IC-Design/blob/v1.0.7/docs/REPRODUCIBILITY.md) describe the separate Synopsys runs and campus library requirements. The RAM layout has unresolved design rule violations.
+
+## Test the FPGA display protocol without a board
+
+Clone the [display controller](https://github.com/lhlizdabezt/DoAnHeThongNhung) and run the following commands with Python 3.9 or later and Tkinter installed.
+
+```bash
+git clone --depth 1 --branch v1.0.13 https://github.com/lhlizdabezt/DoAnHeThongNhung.git display
+cd display
+python scripts/test_display.py
+```
+
+Expect 18 passing tests. One check splits a TCP message across reads so the server must wait for the line feed. The suite uses local sockets and replaces the register writer with a mock. To check the physical output, follow the [board instructions](https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.13/DoAn/de10_hex_text_ssh_project/README.md) and compare the display order with the [register map](https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.13/PROTOCOL.md).
 
 ## Review the hardware and model results
 
 | Project | What to inspect | How to interpret it |
 | --- | --- | --- |
-| [Cyclone V](https://github.com/lhlizdabezt/DoAnHeThongNhung) | Follow the [worked example](https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.12/PROTOCOL.md) from `abc123` to six register writes. | The board demonstrates six displays on a local network. |
+| [Cyclone V](https://github.com/lhlizdabezt/DoAnHeThongNhung) | Follow the [worked example](https://github.com/lhlizdabezt/DoAnHeThongNhung/blob/v1.0.13/PROTOCOL.md) from `abc123` to six register writes. | The board demonstrates six displays on a local network. |
 | [AgriEye](https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation) | Compare the firmware model with the field evaluation of the 38-class INT8 candidate. | The [candidate](https://github.com/lhlizdabezt/ETC00021-Sensors-Measurement-Instrumentation/blob/v1.0.4/project/agrieye/model-audit/MODEL_CARD.md) correctly classified 317 of 1,932 held-out images from PlantSeg, PlantWild, and PlantDoc (16.41%). The team kept the previous model. |
 | [License plate recognition](https://github.com/lhlizdabezt/NhapMonAI) | Check the detector on 9,463 validation images with 13,712 annotated plates. | The 99.45% mAP at 0.50 IoU measures plate localization. Character recognition needs its own evaluation. |
 | [Modulation classification](https://github.com/lhlizdabezt/DEEPDSP-Automatic-Modulation-Classification) | Inspect the executed notebook and the six-class confusion matrix. | The ensemble gained 1.67 percentage points over the CNN on the same 1,320 held-out synthetic frames. Calculate the gain from 22 additional correct predictions before rounding. |
